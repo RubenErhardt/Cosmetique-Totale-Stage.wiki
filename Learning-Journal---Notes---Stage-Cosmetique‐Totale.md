@@ -43,7 +43,7 @@ https://ruben-responsive-header-navbar.webflow.io/
 ```html
 <style>
   .my-div-block {
-    background-color: #3498db; /* Pas dit aan naar de gewenste kleur */
+    background-color: #3498db; 
     padding: 20px;
     margin: 10px;
   }
