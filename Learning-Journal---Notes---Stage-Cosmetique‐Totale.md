@@ -28,4 +28,26 @@ https://ruben-responsive-header-navbar.webflow.io/
 
 ![Screenshot 2025-02-04 163509](https://github.com/user-attachments/assets/827fbc8e-d6fe-4df4-b76f-e16b40bafb99)
 
+## Voorbeeld custom code samen met bestaande elementen
+### Stap 1: Div Block Toevoegen
+- Voeg een **Div Block** toe aan je pagina in Webflow.
+
+### Stap 2: Geef de Div een Class
+- Selecteer de **Div Block** en geef deze een naam in de **Selector** (bijvoorbeeld: `my-div-block`).
+- Dit maakt het makkelijker om de div te targeten met je custom code.
+
+### Stap 3: Voeg Custom Code Toe
+- Voeg een **Embed** element toe binnen de **Div Block**.
+- In de Embed code-editor kun je de volgende **CSS** toevoegen:
+
+```html
+<style>
+  .my-div-block {
+    background-color: #3498db; /* Pas dit aan naar de gewenste kleur */
+    padding: 20px;
+    margin: 10px;
+  }
+</style>
+
+
 
