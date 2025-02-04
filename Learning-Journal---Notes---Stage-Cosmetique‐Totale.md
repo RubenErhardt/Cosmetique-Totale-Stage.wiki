@@ -12,3 +12,5 @@ Eerste versie: https://ninos-supercool-site-f16fb5.webflow.io/
 - Webflow heeft een grote leercurve, en dat merkte ik vandaag goed. Ik moest de header en navbar van Cosmetique Totale namaken in Webflow, en dat vond ik best lastig. Toch heb ik wel veel geleerd over hoe dit programma werkt en hoe ik soms eigen code kan toevoegen om meer controle te krijgen. Langzaam begin ik de logica achter Webflow beter te begrijpen.
 
 Als ik nog een paar dagen kan oefenen, denk ik dat de combinatie van eigen code en Webflow me een snelle en efficiënte frontender kan maken. Het kost wat tijd om erin te komen, maar ik zie wel steeds meer de kracht van dit platform. Toch zijn er wel wat beperkingen, die kan je oplossen met eigen code. Zo kan je die beperkingen omzeilen. Ik hoop dat ik deze stage een perfecte balans kan vinden tussen eigen code en dingen die ik gemakkelijk kan doen met webflow.
+
+https://ruben-responsive-header-navbar.webflow.io/
