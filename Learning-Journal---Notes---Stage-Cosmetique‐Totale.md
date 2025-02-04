@@ -1,4 +1,11 @@
 ## 03/02/2025
+- Intro gesprek en achtergrond cosmetique totale met Daniek, daarna call met Nino over wat er komen gaat en welk programma's etc we gebruiken, hij is helaas ziek dus moest via teams. Ik was zelf wel op kantoor. 
+
+![IMG_9091](https://github.com/user-attachments/assets/b0d47674-5d7d-4579-bc5c-64bfb3c22047)
+
+![Screenshot 2025-02-03 102456](https://github.com/user-attachments/assets/be41185d-78b9-4e52-b549-e8a494540721)
+
+
 - Vandaag moet ik Webflow gaan leren gebruiken door de homepagina na te maken. Dit helpt me om de interface en functionaliteiten van Webflow beter te begrijpen en efficiënter te werken binnen mijn stage. Tijd om erin te duiken en hands-on ervaring op te doen! 🚀
 
 
@@ -14,3 +21,6 @@ Eerste versie: https://ninos-supercool-site-f16fb5.webflow.io/
 Als ik nog een paar dagen kan oefenen, denk ik dat de combinatie van eigen code en Webflow me een snelle en efficiënte frontender kan maken. Het kost wat tijd om erin te komen, maar ik zie wel steeds meer de kracht van dit platform. Toch zijn er wel wat beperkingen, die kan je oplossen met eigen code. Zo kan je die beperkingen omzeilen. Ik hoop dat ik deze stage een perfecte balans kan vinden tussen eigen code en dingen die ik gemakkelijk kan doen met webflow.
 
 https://ruben-responsive-header-navbar.webflow.io/
+
+![Screenshot 2025-02-04 153326](https://github.com/user-attachments/assets/ff3ddd62-0606-4283-81ca-3047b1273b34)
+
