@@ -9,3 +9,6 @@ Eerste versie: https://ninos-supercool-site-f16fb5.webflow.io/
 ## 04/02/2025
 - Vandaag moet de header met navigatie volledig af en volledig responsive zijn. Dit betekent dat hij op alle schermformaten goed moet werken en correct functioneert. De navigatie moet soepel en toegankelijk zijn, zonder visuele of functionele bugs. Dit is de prioriteit voor vandaag.
 
+- Webflow heeft een grote leercurve, en dat merkte ik vandaag goed. Ik moest de header en navbar van Cosmetique Totale namaken in Webflow, en dat vond ik best lastig. Toch heb ik wel veel geleerd over hoe dit programma werkt en hoe ik soms eigen code kan toevoegen om meer controle te krijgen. Langzaam begin ik de logica achter Webflow beter te begrijpen.
+
+Als ik nog een paar dagen kan oefenen, denk ik dat de combinatie van eigen code en Webflow me een snelle en efficiënte frontender kan maken. Het kost wat tijd om erin te komen, maar ik zie wel steeds meer de kracht van dit platform.
