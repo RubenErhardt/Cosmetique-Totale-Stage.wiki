@@ -7,4 +7,5 @@
 Eerste versie: https://ninos-supercool-site-f16fb5.webflow.io/
 
 ## 04/02/2025
+- Vandaag moet de header met navigatie volledig af en volledig responsive zijn. Dit betekent dat hij op alle schermformaten goed moet werken en correct functioneert. De navigatie moet soepel en toegankelijk zijn, zonder visuele of functionele bugs. Dit is de prioriteit voor vandaag.
 
