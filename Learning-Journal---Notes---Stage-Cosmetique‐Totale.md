@@ -48,6 +48,8 @@ https://ruben-responsive-header-navbar.webflow.io/
     margin: 10px;
   }
 </style>
+```
+
 
 ## 05-02
 - Vandaag was mijn eerste dag thuiswerken tijdens mijn stage. Ik ging verder met de header, navbar en hero volledig responsive maken in Webflow. Het was een behoorlijke klus, aangezien ik nog steeds wat struggle met bepaalde dingen, maar ik ben trots op het eindresultaat. Het voelt goed om te zien hoeveel ik weer geleerd heb, en ik begin elke dag meer verstand te krijgen van Webflow. 😊 De bedoeling is dat ik me comfortabel ga voelen tussen webflow en custom code. 
