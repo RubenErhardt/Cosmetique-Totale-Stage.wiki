@@ -65,10 +65,13 @@ https://ruben-responsive-header-navbar.webflow.io/
 ## 06-02
 - Vandaag heb ik de header, navbar en hero-sectie afgerond in Webflow – mijn eerste echte taak! 🚀 Mijn werk werd goed ontvangen en de feedback was positief. Daarna kreeg ik een briefing over MediDerm, het dochterbedrijf van Cosmetique Totale, waar ik mijn stage loop.
 
+https://github.com/user-attachments/assets/53119ef3-a189-4354-8b57-eb35ba57e0e7
+
 - Samen met Nino ga ik de website redesignen. Hij heeft de taken uitgezet in Asana en mijn eerste opdracht is het opzetten van een living styleguide. MediDerm gebruikt momenteel groen en blauw, maar moet de Cosmetique Totale kleuren krijgen. Daar ben ik vandaag druk mee bezig geweest.
 
 - Daarnaast heb ik alvast een klein beginnetje gemaakt aan de homepagina, maar ik besef dat ik me eerst volledig moet focussen op het afronden (of zo ver mogelijk krijgen) van de living styleguide voordat ik verder ga met andere onderdelen. Nino vond mijn aanpak en ontwerpstijl goed en gaf aan dat ik out of the box mag denken. Maar eerst: 100% focus op de styleguide! 🎯🔥
 
+![Styleguide](https://github.com/user-attachments/assets/92b77bf7-ee07-456c-997e-f81f2e8539cf)
 
 
 
