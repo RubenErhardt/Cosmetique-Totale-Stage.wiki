@@ -81,8 +81,10 @@ Vandaag ga ik verder met het redesign van Mediderm en het overzetten van de cont
 
 Zo verdeel ik de taken efficiënt en zorg ik ervoor dat beide projecten vooruitgaan. 🚀
 
+### Dermapura oud:
 ![Screenshot 2025-02-07 084516](https://github.com/user-attachments/assets/e4832069-0d56-4586-9842-dbc4a3e77cd7)
 
+### Dermapura nieuw:
 ![Screenshot 2025-02-07 084530](https://github.com/user-attachments/assets/7dfc911a-7411-492d-966e-f6a14de50904)
 
 
