@@ -73,5 +73,19 @@ https://github.com/user-attachments/assets/53119ef3-a189-4354-8b57-eb35ba57e0e7
 
 ![Styleguide](https://github.com/user-attachments/assets/92b77bf7-ee07-456c-997e-f81f2e8539cf)
 
+## 07-02
+Vandaag ga ik verder met het redesign van Mediderm en het overzetten van de content van Dermapura naar de huisstijl van Cosmetique Totale. Ik heb de vrijheid om af te wisselen en te bepalen wat wanneer het beste uitkomt.
+
+📌 Ochtend (tot de lunch): Focus op Dermapura – content aanpassen en invoeren volgens de bestaande templates.
+📌 Middag: Verder met het Mediderm redesign – visuele aanpassingen en optimalisaties doorvoeren.
+
+Zo verdeel ik de taken efficiënt en zorg ik ervoor dat beide projecten vooruitgaan. 🚀
+
+![Screenshot 2025-02-07 084516](https://github.com/user-attachments/assets/e4832069-0d56-4586-9842-dbc4a3e77cd7)
+
+![Screenshot 2025-02-07 084530](https://github.com/user-attachments/assets/7dfc911a-7411-492d-966e-f6a14de50904)
+
+
+
 
 
