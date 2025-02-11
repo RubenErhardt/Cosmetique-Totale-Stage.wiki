@@ -95,7 +95,7 @@ Nino vond het te saai. Dus zijn we gegaan voor een geheel nieuw design. We hebbe
 Vandaag had ik assesment dag van het vorige semester. Ik heb deze gehaald. 
 
 ## 11/02
-Vandaag ga ik door met het redesign van Dermapura. Eerst heb ik een spoedtaak gekregen om alle urls te gaan veranderen, saai maar t hoort erbij. Ook moet ik een componentje maken waarbij het jaartal automatisch veranderd. 
+Vandaag ga ik door met het redesign van Dermapura. Eerst heb ik een spoedtaak gekregen om alle urls te gaan veranderen, saai maar t hoort erbij. Ook moet ik een componentje maken waarbij het jaartal automatisch veranderd. Ik heb veel geholpen met urls veranderen en logica van de website veranderd zodat de gebruiker een fijne ervaring heeft. Ook heb ik code herschreven om een bepaalde url te kopppelen aan een bepaald id. Het was wel heel erg heftig vandaag.
 
 
 
