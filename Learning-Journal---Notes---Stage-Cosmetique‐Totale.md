@@ -87,6 +87,15 @@ Zo verdeel ik de taken efficiënt en zorg ik ervoor dat beide projecten vooruitg
 ### Dermapura nieuw:
 ![Screenshot 2025-02-07 084530](https://github.com/user-attachments/assets/7dfc911a-7411-492d-966e-f6a14de50904)
 
+Nino vond het te saai. Dus zijn we gegaan voor een geheel nieuw design. We hebben heen en weer gesparred en zijn nu tot deze landingspage gekomen
+
+![Desktop 1440 x 1025](https://github.com/user-attachments/assets/7b215c70-c895-472a-88a3-56adbe2ff788)
+
+## 10/02 
+Vandaag had ik assesment dag van het vorige semester. Ik heb deze gehaald. 
+
+## 11/02
+Vandaag ga ik door met het redesign van Dermapura. 
 
 
 
