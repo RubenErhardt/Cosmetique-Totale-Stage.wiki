@@ -97,6 +97,33 @@ Vandaag had ik assesment dag van het vorige semester. Ik heb deze gehaald.
 ## 11/02
 Vandaag ga ik door met het redesign van Dermapura. Eerst heb ik een spoedtaak gekregen om alle urls te gaan veranderen, saai maar t hoort erbij. Ook moet ik een componentje maken waarbij het jaartal automatisch veranderd. Ik heb veel geholpen met urls veranderen en logica van de website veranderd zodat de gebruiker een fijne ervaring heeft. Ook heb ik code herschreven om een bepaalde url te kopppelen aan een bepaald id. Het was wel heel erg heftig vandaag.
 
+```JS
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+    let originalUrl = "https://booking.cosmetique-totale.com/fr-fr/first-appointment/";
+    
+    const locaties = {
+        locatie1: "367",
+        locatie2: "356",
+        locatie3: "374",
+        locatie4: "371",
+        locatie5: "357"
+    };
+
+    Object.keys(locaties).forEach(id => {
+        const button = document.getElementById(id);
+        if (button) {
+            button.addEventListener('click', function() {
+                const finalUrl = originalUrl + locaties[id];
+                window.location.href = finalUrl;
+            });
+        }
+    });
+});
+</script>
+```
+
 
 
 
