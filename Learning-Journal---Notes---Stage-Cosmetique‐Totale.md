@@ -124,6 +124,9 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 ```
 
+##12/02
+Vandaag kantoor werken, en doorgaan waar we gister geindigd zijn. Knallen maar. 
+
 
 
 
