@@ -153,6 +153,8 @@ Vandaag ga ik door met waar ik gebleven ben en door met urls veranderen en logic
 
 Ook heb ik mijn eerste taken mogen doorverwijzen. Deze taken heb ik uitgelegd en doorverwezen naar iemand anders. Grote verantwoordelijkheid. 
 
+![Screenshot 2025-02-13 102152](https://github.com/user-attachments/assets/0c32484a-25c6-4663-8081-988c9e9de501)
+
 
 
 
