@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', function() {
 ```
 
 ## 12/02
-Vandaag kantoor werken, en doorgaan waar we gister geindigd zijn. Knallen maar. Het is soms erg repeatable werk en soms erg ingewikkeld. Wel leer ik van de logica hoe een website in elkaar zit, en url logica. Ook leer ik bepaalde code begrijpen in de website die te maken hebben met de urls. 
+Vandaag thuis werken, en doorgaan waar we gister geindigd zijn. Knallen maar. Het is soms erg repeatable werk en soms erg ingewikkeld. Wel leer ik van de logica hoe een website in elkaar zit, en url logica. Ook leer ik bepaalde code begrijpen in de website die te maken hebben met de urls. 
 
 ```JS
 <script> 
@@ -146,8 +146,8 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 ```
-
-
+## 13-02 
+Vandaag ga ik door met waar ik gebleven ben en door met urls veranderen en logica, het is een spoedgeval en moet zo snel mogelijk geregeled worden. Dit omdat de websites daadwerkelijk door heel veel users hebben. 
 
 
 
