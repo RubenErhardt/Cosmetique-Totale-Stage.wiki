@@ -124,8 +124,30 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 ```
 
-##12/02
-Vandaag kantoor werken, en doorgaan waar we gister geindigd zijn. Knallen maar. 
+## 12/02
+Vandaag kantoor werken, en doorgaan waar we gister geindigd zijn. Knallen maar. Het is soms erg repeatable werk en soms erg ingewikkeld. Wel leer ik van de logica hoe een website in elkaar zit, en url logica. Ook leer ik bepaalde code begrijpen in de website die te maken hebben met de urls. 
+
+```JS
+<script> 
+document.addEventListener('DOMContentLoaded', function() {
+
+  const buttons = document.querySelectorAll('[data-url]');
+
+  buttons.forEach(function(button) {
+    button.addEventListener('click', function() {
+
+      const url = button.getAttribute('data-url');
+      if (url) {
+
+        window.location.href = `https://www.cosmetiquetotale.de/location-hamburg?originalUrl=${encodeURIComponent(url)}`;
+      }
+    });
+  });
+});
+</script>
+```
+
+
 
 
 
