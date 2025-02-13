@@ -146,6 +146,8 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 ```
+![Screenshot 2025-02-12 113316](https://github.com/user-attachments/assets/bb047693-92de-445b-b686-98bff5f0149c)
+
 ## 13-02 
 Vandaag ga ik door met waar ik gebleven ben en door met urls veranderen en logica, het is een spoedgeval en moet zo snel mogelijk geregeled worden. Dit omdat de websites daadwerkelijk door heel veel users hebben. 
 
