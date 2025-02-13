@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function() {
 ![Screenshot 2025-02-12 113316](https://github.com/user-attachments/assets/bb047693-92de-445b-b686-98bff5f0149c)
 
 ## 13-02 
-Vandaag ga ik door met waar ik gebleven ben en door met urls veranderen en logica, het is een spoedgeval en moet zo snel mogelijk geregeled worden. Dit omdat de websites daadwerkelijk door heel veel users hebben. 
+Vandaag ga ik door met waar ik gebleven ben en door met urls veranderen en logica, het is een spoedgeval en moet zo snel mogelijk geregeled worden. Dit omdat de websites daadwerkelijk door heel veel users hebben. Samen met David en Nino hebben we een belangrijke meeting gehad. Ik heb deze aangevraagd omdat er toch veel onduidelijk was. We hebben een ongeveer een half uur overleged wat de gang van zaken is en wat precies de bedoeling is zodat er geen dubbel of onnodig werk wordt gedaa. David is de CEO van dit bedrijf. Hij heeft alles rustig en netjes uitgelegd. Aan de slag.
 
 
 
