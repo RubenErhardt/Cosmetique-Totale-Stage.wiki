@@ -155,6 +155,44 @@ Ook heb ik mijn eerste taken mogen doorverwijzen. Deze taken heb ik uitgelegd en
 
 ![Screenshot 2025-02-13 102152](https://github.com/user-attachments/assets/0c32484a-25c6-4663-8081-988c9e9de501)
 
+## 14-02
+### Fallback url
+we kwamen achter eeen probleem. Wanneer de gebruiker op de locatie pagina komt zonder de hoofdpagina te gebruiken, wordt die niet doorverwezen. Ik heb  toen een oplossing gezocht. Ik heb een fallbback url bedacht.
+
+```JS
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const params = new URLSearchParams(window.location.search);
+  let originalUrl = params.get('originalUrl');
+  const fallbackUrl = "https://buchen.cosmetique-totale.com/de-de/treatment/beratung-laserhaarentfernung";
+
+  if (!originalUrl) {
+    originalUrl = fallbackUrl;
+  }
+
+  const locatie1Button = document.getElementById('locatie1');
+  const locatie2Button = document.getElementById('locatie2');
+
+  if (!locatie1Button || !locatie2Button) {
+    return;
+  }
+
+  locatie1Button.addEventListener('click', function() {
+    const finalUrl = `${originalUrl}/5/schedule/`;
+    window.location.href = finalUrl;
+  });
+
+  locatie2Button.addEventListener('click', function() {
+    const finalUrl = `${originalUrl}/2/schedule/`;
+    window.location.href = finalUrl;
+  });
+});
+
+</script>
+```
+
+Wat er dus gebeurd is dat die checkt of er een originall url is, zoniet wordt de fallback urll de original
+
 
 
 
