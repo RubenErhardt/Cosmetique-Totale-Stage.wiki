@@ -191,7 +191,8 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 ```
 
-Wat er dus gebeurd is dat die checkt of er een originall url is, zoniet wordt de fallback urll de original
+Wat er dus gebeurd is dat die checkt of er een originall url is, zoniet wordt de fallback urll de original. 
+Ook heb ik voorgesteld om van een bepaalde button een component te maken, en dat vonden ze een goed idee zodat dit veeell werk in de toekomst gaat besparen. 
 
 
 
