@@ -207,6 +207,29 @@ Ik ga met de tool HTMLtoflow proberen te werken, ik ga leren hoe het in elkaar z
 
 https://github.com/user-attachments/assets/878960af-ff50-4b5e-90c3-abfce8551698
 
+```JS
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    gsap.from(".hero-title", {
+      opacity: 0,
+      y: -50,
+      duration: 1.2,
+      ease: "power3.out"
+    });
+
+    gsap.from(".hero-image", {
+      opacity: 0,
+      scale: 0.9,
+      duration: 1.5,
+      delay: 0.3,
+      ease: "power3.out"
+    });
+  });
+</script>
+```
+
 
 
 
