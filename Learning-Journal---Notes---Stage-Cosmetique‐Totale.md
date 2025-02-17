@@ -231,6 +231,7 @@ https://github.com/user-attachments/assets/878960af-ff50-4b5e-90c3-abfce8551698
 ```
 Voorstel variabelen gebruiken webflow https://webflow.com/updates/variable-modes
 
+![Screenshot 2025-02-17 130146](https://github.com/user-attachments/assets/f61ef7d4-3ca8-4c19-abb6-082ded79f0e1)
 
 
 
