@@ -196,6 +196,12 @@ Ook heb ik voorgesteld om van een bepaalde button een component te maken, en dat
 
 ## 17-02
 Vandaag ga ik weer door met redesign van Dermapura. Ook check ik de laatste linkjes, en fix ik de laatste issues. Dan kunnen we de linkjes afsluiten. 
+We hebben daarbij verschillende user stories gebruikt om te testen. Hier zijn enkele voorbeelden:
+
+1. Als klant wil ik een afspraak maken via de ‘Maak een afspraak’-knop op de homepage, zodat ik direct naar de juiste boekingspagina word geleid.
+2. Als klant wil ik een afspraak maken via de behandelingspagina van laserontharing, zodat ik direct kan inplannen zonder te zoeken.
+3. Als klant wil ik een afspraak maken via een online boekingswidget op de website, zodat ik direct de beschikbare data en locaties kan zien en zonder tussenstappen een afspraak kan inplannen.
+4. Als klant wil ik een afspraak kunnen maken via een pop-up op de website die mij een afspraak voorstelt op basis van mijn browsegedrag, zodat ik direct actie kan ondernemen zonder te zoeken.
 
 
 
