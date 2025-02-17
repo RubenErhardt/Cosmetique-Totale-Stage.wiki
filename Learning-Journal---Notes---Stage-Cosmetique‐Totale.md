@@ -203,6 +203,10 @@ We hebben daarbij verschillende user stories gebruikt om te testen. Hier zijn en
 3. Als klant wil ik een afspraak maken via een online boekingswidget op de website, zodat ik direct de beschikbare data en locaties kan zien en zonder tussenstappen een afspraak kan inplannen.
 4. Als klant wil ik een afspraak kunnen maken via een pop-up op de website die mij een afspraak voorstelt op basis van mijn browsegedrag, zodat ik direct actie kan ondernemen zonder te zoeken.
 
+Ik ga met de tool HTMLtoflow proberen te werken, ik ga leren hoe het in elkaar zit. Ook ga ik leren hoe ik GSAP toevoeg en gebruik in webflow. 
+
+https://github.com/user-attachments/assets/878960af-ff50-4b5e-90c3-abfce8551698
+
 
 
 
