@@ -194,6 +194,9 @@ document.addEventListener('DOMContentLoaded', function() {
 Wat er dus gebeurd is dat die checkt of er een originall url is, zoniet wordt de fallback urll de original. 
 Ook heb ik voorgesteld om van een bepaalde button een component te maken, en dat vonden ze een goed idee zodat dit veeell werk in de toekomst gaat besparen. 
 
+##17-02
+Vandaag ga ik weer door met redesign van Dermapura. Ook check ik de laatste linkjes, en fix ik de laatste issues. Dan kunnen we de linkjes afsluiten. 
+
 
 
 
