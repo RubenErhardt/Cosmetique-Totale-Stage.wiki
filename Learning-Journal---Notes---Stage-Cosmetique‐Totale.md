@@ -229,6 +229,7 @@ https://github.com/user-attachments/assets/878960af-ff50-4b5e-90c3-abfce8551698
   });
 </script>
 ```
+Voorstel variabelen gebruiken webflow https://webflow.com/updates/variable-modes
 
 
 
