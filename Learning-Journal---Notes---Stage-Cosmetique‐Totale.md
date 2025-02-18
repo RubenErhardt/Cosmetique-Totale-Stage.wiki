@@ -233,5 +233,9 @@ Voorstel variabelen gebruiken webflow https://webflow.com/updates/variable-modes
 
 ![Screenshot 2025-02-17 130146](https://github.com/user-attachments/assets/f61ef7d4-3ca8-4c19-abb6-082ded79f0e1)
 
+## 18-02
+Vandaag ben ik vooral bezig geweest met het redesign van Dermapura. Ik heb gewerkt aan de visuele opzet en daarbij verschillende dingen geprobeerd om tot een sterkere vormgeving te komen. Daarnaast heb ik geholpen met het optimaliseren van linkjes en ben ik meer gericht gaan werken aan de FDND-matrix, zodat ik hier beter bewijslast voor kan verzamelen.
+
+Nino en ik hebben vandaag veel gesparred over het design, inspiratie opgedaan en verschillende ideeën getest om de site visueel en functioneel te verbeteren.
 
 
