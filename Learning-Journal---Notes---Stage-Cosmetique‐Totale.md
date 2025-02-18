@@ -238,4 +238,13 @@ Vandaag ben ik vooral bezig geweest met het redesign van Dermapura. Ik heb gewer
 
 Nino en ik hebben vandaag veel gesparred over het design, inspiratie opgedaan en verschillende ideeën getest om de site visueel en functioneel te verbeteren.
 
+![Frame 319](https://github.com/user-attachments/assets/77af17c8-ad6d-4832-9271-89b60f6defd9)
+
+![Screenshot 2025-02-18 154338](https://github.com/user-attachments/assets/bca8eab3-36b0-48fc-b939-d2f72a156bdc)
+![Screenshot 2025-02-18 154927](https://github.com/user-attachments/assets/831ff4f1-ba40-4ee1-9c0f-5e7c6ffd14fd)
+![Screenshot 2025-02-18 161145](https://github.com/user-attachments/assets/43ac6e97-2fc5-4e4b-a61b-43148a2c8ed9)
+![Screenshot 2025-02-18 162318](https://github.com/user-attachments/assets/441ed65d-7fd5-435b-832f-20319c3282f9)
+![Screenshot 2025-02-18 162407](https://github.com/user-attachments/assets/99c747e6-d666-4d38-9c44-55aa1b513e9e)
+
+
 
