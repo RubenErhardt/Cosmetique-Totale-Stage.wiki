@@ -246,5 +246,10 @@ Nino en ik hebben vandaag veel gesparred over het design, inspiratie opgedaan en
 ![Screenshot 2025-02-18 162318](https://github.com/user-attachments/assets/441ed65d-7fd5-435b-832f-20319c3282f9)
 ![Screenshot 2025-02-18 162407](https://github.com/user-attachments/assets/99c747e6-d666-4d38-9c44-55aa1b513e9e)
 
+## 19/02 
+![4c74ebde059a7cc9390af4d311033e55](https://github.com/user-attachments/assets/434b58ff-4f9c-4ce9-b28b-cfb094d14ab2)
+
+
+
 
 
