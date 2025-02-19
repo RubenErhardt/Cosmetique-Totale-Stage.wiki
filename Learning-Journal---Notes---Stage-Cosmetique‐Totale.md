@@ -249,6 +249,17 @@ Nino en ik hebben vandaag veel gesparred over het design, inspiratie opgedaan en
 ## 19/02 
 ![4c74ebde059a7cc9390af4d311033e55](https://github.com/user-attachments/assets/434b58ff-4f9c-4ce9-b28b-cfb094d14ab2)
 
+Vandaag ben ik druk bezig geweest met inspiratie voor de rest van de landingspagina. Ik heb me vooral gefocust op de hero-section en daar veel aandacht aan besteed. Daarnaast heb ik nog wat kleine aanpassingen in de code gemaakt om dingen te verfijnen.
+
+Om meer ideeën op te doen, heb ik verschillende video's gekeken en inspiratie verzameld. Naast dat heb ik ook wat kleine experimenten gecodeerd om te testen wat goed werkt. Kortom, een productieve dag vol design en ontwikkeling!
+
+https://www.youtube.com/watch?v=nWbBZPjev_0&list=PLKn5385reron0i1BeC-PX9pg3x-vWM2Jj&index=12
+
+hero veranderd op basis van deze video
+
+![Desktop 1440 x 1027](https://github.com/user-attachments/assets/6fe07ab7-0928-4696-87d5-76a7d1d9f8ab)
+
+
 
 
 
