@@ -261,6 +261,74 @@ hero veranderd op basis van deze video
 
 ![Frame 324-min](https://github.com/user-attachments/assets/752b154b-bdb6-4a3d-86f7-9988e031d3fa)
 
+## 20-02
+
+Vandaag heb ik geholpen met het overzetten van de Duitse content in de huisstijl. Nino had mooie, duidelijke taken voor me klaargezet in Asana, wat het proces lekker gestructureerd maakte.
+
+Daarna kwam er een spoedgevalletje vanuit David tijdens een meeting. Er moesten spelfouten worden verbeterd en daarnaast moest er een script worden geschreven voor de ID-linking in de modulator. Dat heb ik opgepakt, geschreven en getest.
+
+```JS
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    function openTabFromURL() {
+        const hash = window.location.hash.substring(1); 
+        if (hash) {
+            const allTabs = document.querySelectorAll('.w-tab-pane');
+            const targetTab = document.getElementById(hash); 
+
+            if (targetTab) {
+              
+                history.replaceState(null, null, window.location.pathname);
+                allTabs.forEach(tab => tab.classList.remove('w--tab-active'));
+                targetTab.classList.add('w--tab-active');
+
+                const allTabLinks = document.querySelectorAll('.w-tab-link');
+                allTabLinks.forEach(link => link.classList.remove('w--current'));
+
+                const matchingTabLink = document.querySelector(`[data-tab="${hash}"]`);
+                if (matchingTabLink) {
+                    matchingTabLink.classList.add('w--current');
+                    matchingTabLink.click(); 
+                }
+
+                setTimeout(() => {
+                    history.replaceState(null, null, `#${hash}`);
+                }, 10);
+            }
+        }
+    }
+
+    function updateURLOnTabChange() {
+        const tabLinks = document.querySelectorAll('.w-tab-link'); 
+        
+        tabLinks.forEach(tab => {
+            tab.addEventListener("click", function () {
+                const tabId = tab.getAttribute("data-tab");
+                if (tabId) {
+                    history.replaceState(null, null, `#${tabId}`); 
+                }
+            });
+        });
+    }
+
+    openTabFromURL();
+    updateURLOnTabChange();
+});
+
+</script>
+```
+
+![Screenshot 2025-02-20 150015](https://github.com/user-attachments/assets/b5845b9c-31de-4afc-89b5-db66931f5d2d)
+
+
+https://github.com/user-attachments/assets/dd8d85ea-a634-4c5f-8b41-0fdf883edb12
+
+
+
+Nu ga ik nog wat schoolwerk fixen en netjes afronden. Morgen weer volle bak knallen met de Duitse pagina's! 🚀
+
+
+
 
 
 
