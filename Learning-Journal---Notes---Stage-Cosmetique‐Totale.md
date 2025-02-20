@@ -259,6 +259,9 @@ hero veranderd op basis van deze video
 
 ![Desktop 1440 x 1027](https://github.com/user-attachments/assets/6fe07ab7-0928-4696-87d5-76a7d1d9f8ab)
 
+![Frame 324-min](https://github.com/user-attachments/assets/752b154b-bdb6-4a3d-86f7-9988e031d3fa)
+
+
 
 
 
