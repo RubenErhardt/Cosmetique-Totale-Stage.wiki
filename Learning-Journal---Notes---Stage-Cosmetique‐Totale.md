@@ -327,9 +327,16 @@ https://github.com/user-attachments/assets/dd8d85ea-a634-4c5f-8b41-0fdf883edb12
 
 Nu ga ik nog wat schoolwerk fixen en netjes afronden. Morgen weer volle bak knallen met de Duitse pagina's! 🚀
 
+## 24-02
+Ik ben weer een stuk verder met mijn Asana-taken. Content is overgezet en in de juiste stijl gezet. Vandaag ook bezig geweest met:
 
+✅ Meta title & description toegevoegd
+✅ URL’s gecheckt en aangepast waar nodig
+✅ Afbeeldingen geoptimaliseerd en geüpload
+✅ Alt-teksten toegevoegd
+✅ Interne links gecontroleerd en aangepast
 
-
+De content check voor Dermapura (DE) is pittig, vooral omdat ik een CMS moet maken en de stijlen met code goed moet krijgen. Maar het gaat de goede kant op! 💪
 
 
 
