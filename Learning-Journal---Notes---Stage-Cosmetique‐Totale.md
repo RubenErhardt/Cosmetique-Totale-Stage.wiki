@@ -338,6 +338,9 @@ Ik ben weer een stuk verder met mijn Asana-taken. Content is overgezet en in de 
 
 De content check voor Dermapura (DE) is pittig, vooral omdat ik een CMS moet maken en de stijlen met code goed moet krijgen. Maar het gaat de goede kant op! 💪
 
+![Screenshot 2025-02-24 165810](https://github.com/user-attachments/assets/ce43d4ab-6914-4587-ad1b-b91b150900f0)
+
+
 
 
 
