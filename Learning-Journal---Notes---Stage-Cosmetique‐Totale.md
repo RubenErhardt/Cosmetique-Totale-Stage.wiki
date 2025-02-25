@@ -415,6 +415,12 @@ CMS maken voor FAQ team en institute is gemaakt. Die laad ik nu in met wat custo
 ``` 
 ![Screenshot 2025-02-25 150021](https://github.com/user-attachments/assets/5be10e6e-5e52-4d08-86ca-9cb0dca7508c)
 
+Is alleen een probleem met webflow. 
+![Screenshot 2025-02-25 135807](https://github.com/user-attachments/assets/c724167e-4247-4738-b292-948b179b434d)
+
+hier heb ik als taak van nino gekregen om een oplossing te zoeken met code en webflow. 
+
+
 
 
 
