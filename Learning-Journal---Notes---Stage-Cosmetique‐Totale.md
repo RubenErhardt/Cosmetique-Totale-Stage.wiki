@@ -340,6 +340,82 @@ De content check voor Dermapura (DE) is pittig, vooral omdat ik een CMS moet mak
 
 ![Screenshot 2025-02-24 165810](https://github.com/user-attachments/assets/ce43d4ab-6914-4587-ad1b-b91b150900f0)
 
+## 25/02  
+CMS maken voor FAQ team en institute is gemaakt. Die laad ik nu in met wat custom code.
+```
+<style>
+				.faq-container{
+        max-width:600px;
+        }
+
+        details {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            background: #fff;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        summary {
+            padding: 15px;
+            font-size: 18px;
+            cursor: pointer;
+            position: relative;
+            color:black;
+            list-style: none;
+        }
+
+        summary::after {
+            content: "+"; /* Open icoon */
+            position: absolute;
+            right: 20px;
+             color:black;
+            font-size: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            content: "−"; 
+             color:black;/* Gesloten icoon */
+        }
+
+        .faq-content {
+            padding: 15px;
+            font-size: 16px;
+             color:black;
+            background: #fafafa;
+            border-top: 1px solid #ddd;
+        }
+
+        /* Smooth animation */
+        details[open] .faq-content {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-5px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+
+<div class="faq-container">
+    <details>
+        <summary>{{wf {&quot;path&quot;:&quot;name&quot;,&quot;type&quot;:&quot;PlainText&quot;\} }}</summary>
+        <div class="faq-content">{{wf {&quot;path&quot;:&quot;antwoord&quot;,&quot;type&quot;:&quot;PlainText&quot;\} }}</div>
+    </details>
+</div>
+``` 
+![Screenshot 2025-02-25 150021](https://github.com/user-attachments/assets/5be10e6e-5e52-4d08-86ca-9cb0dca7508c)
+
+
 
 
 
