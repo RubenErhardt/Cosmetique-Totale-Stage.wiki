@@ -420,7 +420,26 @@ Is alleen een probleem met webflow.
 
 hier heb ik als taak van nino gekregen om een oplossing te zoeken met code en webflow. 
 
+```js
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+      let categories = new Set();
+      
+      document.querySelectorAll(".w-dyn-item").forEach(item => {
+          let category = item.getAttribute("data-category");
+          let header = item.querySelector("h2"); 
 
+          if (category) { 
+              if (categories.has(category)) {
+                  if (header) header.remove();
+              } else {
+                  categories.add(category);
+              }
+          }
+      });
+  });
+</script>
+```
 
 
 
