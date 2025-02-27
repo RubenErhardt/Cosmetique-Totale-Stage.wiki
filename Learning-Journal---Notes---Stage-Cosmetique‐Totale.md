@@ -441,6 +441,10 @@ hier heb ik als taak van nino gekregen om een oplossing te zoeken met code en we
 </script>
 ```
 
+##26-02 
+
+Vandaag heb ik verder gewerkt aan de Derma Pura website in Webflow, waarbij ik de CMS-structuur heb opgezet en content heb overgezet. Daarnaast heb ik fouten opgelost en eigen code geïntegreerd om bepaalde functionaliteiten te verbeteren. Alles werkt nu beter binnen het bestaande framework, maar ik blijf nog finetunen waar nodig.
+
 
 
 
