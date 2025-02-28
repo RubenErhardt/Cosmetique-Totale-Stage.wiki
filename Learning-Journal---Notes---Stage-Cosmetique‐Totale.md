@@ -449,6 +449,11 @@ Ik heb david geholpen samen met robin met de website. Redesign van vestigingen o
 
 ![image](https://github.com/user-attachments/assets/727e5d0d-27ea-46ba-90a8-44f9ce2148b0)
 
+## 28-02 
+Doorgegaan met derma pura overzetten. Goede flow te pakken gehad vandaag. Veel gedaan, nog veel te doen. 
+
+https://huidtherapeuten-5b6828dc8a018147262cdbd.webflow.io/
+
 
 
 
