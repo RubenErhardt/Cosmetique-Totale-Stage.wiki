@@ -442,8 +442,13 @@ hier heb ik als taak van nino gekregen om een oplossing te zoeken met code en we
 ```
 
 ## 26-02 
-
 Vandaag heb ik verder gewerkt aan de Derma Pura website in Webflow, waarbij ik de CMS-structuur heb opgezet en content heb overgezet. Daarnaast heb ik fouten opgelost en eigen code geïntegreerd om bepaalde functionaliteiten te verbeteren. Alles werkt nu beter binnen het bestaande framework, maar ik blijf nog finetunen waar nodig.
+
+## 27-02 
+Ik heb david geholpen samen met robin met de website. Redesign van vestigingen op mobiel, en redesign van reviews sterren componentje boven aan de website. We hebben daar een lange tijd aan gezeten. Ook heb ik daniek geholpen met een bepaalde sectie die moest toegevoegd worden op de skinnovation website. Voor de rest ben ik doorgegaan met derma pura content en stijl naar comestique stijl gaan maken. Vooral de content met wat simpele styling. Redesign komt later. 
+
+![image](https://github.com/user-attachments/assets/727e5d0d-27ea-46ba-90a8-44f9ce2148b0)
+
 
 
 
