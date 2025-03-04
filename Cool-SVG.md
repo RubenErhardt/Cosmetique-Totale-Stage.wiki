@@ -109,3 +109,22 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 ```
+
+effiencter 
+```JS
+document.addEventListener("DOMContentLoaded", function () {
+    const cardBorsten = document.querySelector(".card-borsten");
+    const borstenPath = document.querySelector(".borsten");
+
+    function setColors(color) {
+        borstenPath.style.fill = color;
+        cardBorsten.style.backgroundColor = color;
+    }
+
+    // Event listeners voor zowel de kaart als de SVG-path
+    [cardBorsten, borstenPath].forEach(element => {
+        element.addEventListener("mouseenter", () => setColors("pink"));
+        element.addEventListener("mouseleave", () => setColors("white"));
+    });
+});
+```
