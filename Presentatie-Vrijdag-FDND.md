@@ -89,7 +89,7 @@ https://github.com/user-attachments/assets/a9038036-b52a-407e-baf6-bcb6283de2e3
 ---
 
 ## 🔜 **Wat komt eraan?**  
-- **Verder gaan in webflow met style aanpassing derma pura naar cosmetique ( redesign daarna mogelijk )
+- **Verder gaan in webflow met style aanpassing derma pura naar cosmetique ( redesign daarna mogelijk )**
 - **Verdieping in Webflow + GSAP voor animaties**  
 - **Meer automatisering in CMS & Webflow-componenten**  
 - **Verder bouwen aan Digital Garden →**  
