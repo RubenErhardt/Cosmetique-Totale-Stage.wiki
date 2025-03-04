@@ -82,3 +82,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 ```
+
+```JS
+document.addEventListener("DOMContentLoaded", function () {
+    const cardBorsten = document.querySelector(".card-borsten");
+    const borstenPath = document.querySelector(".borsten");
+
+    function setBorstenColor(color) {
+        borstenPath.style.fill = color;
+    }
+
+    function setCardBorstenColor(color) {
+        cardBorsten.style.backgroundColor = color;
+    }
+
+    cardBorsten.addEventListener("mouseenter", () => setBorstenColor("pink"));
+    cardBorsten.addEventListener("mouseleave", () => setBorstenColor("white"));
+    borstenPath.addEventListener("mouseenter", () => setBorstenColor("pink"));
+    borstenPath.addEventListener("mouseleave", () => setBorstenColor("white"));
+
+    borstenPath.addEventListener("mouseenter", () => setCardBorstenColor("pink"));
+    borstenPath.addEventListener("mouseleave", () => setCardBorstenColor("white"));
+    cardBorsten.addEventListener("mouseenter", () => setCardBorstenColor("pink"));
+    cardBorsten.addEventListener("mouseleave", () => setCardBorstenColor("white"));
+
+
+});
+```
