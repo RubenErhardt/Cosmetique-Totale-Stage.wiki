@@ -7,7 +7,7 @@
 ### **Webflow Development & Custom Code**  
 - Opgezet: **Living Styleguide** (Derma Pura DE → Cosmetique Totale branding)  
 - **Derma Pura DE pagina's omzetten naar branding comsetique totale met responsiveness dat heel belangrijk is**  
-- **Webflow’s beperkingen omzeild met custom code**, dus combinatie van Webflow-integratie en custom embedded code  
+- **Webflow’s met custom code**, dus combinatie van Webflow-integratie en custom embedded code en hoe ik dat snel en goed kan toepassen.  
 
 🔗 **[Live Webflow Project](https://huidtherapeuten-5b6828dc8a018147262cdbd.webflow.io/)**  
 
