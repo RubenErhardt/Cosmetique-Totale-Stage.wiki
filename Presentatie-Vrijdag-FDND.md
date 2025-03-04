@@ -100,7 +100,7 @@ https://github.com/user-attachments/assets/a9038036-b52a-407e-baf6-bcb6283de2e3
 ## 🚀 **Key takeaway voor de Tribe**  
 Op dit moment combineer ik vooral **Webflow, custom code en UX/technische optimalisaties** om de **website sneller, efficiënter en interactiever** te maken en daarom netjes de comsetique stijl op de derma pura site te zetten. Daarnaast werk ik aan **Digital Garden** omdat ik het heel leuk vind, daarin netjes me notes kan verstoppen, me ei kwijt kan en kan blijven oefenen met sveltekit.  
 
-Daarnaast ga ik werken aan **cases zoals Shopify-optimalisatie ideeen en database-interacties**, die impact hebben op conversie en gebruikerservaring. En vele andere dingen die nog komen. Het is geen moment saai. 
+Als laatst ga ik werken aan **cases zoals Shopify-optimalisatie ideeen en database-interacties**, die impact hebben op conversie en gebruikerservaring. En vele andere dingen die nog komen. Het is geen moment saai. 
 
 ---
 
