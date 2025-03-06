@@ -590,6 +590,24 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 ```
 
+## 05-03-2025
+Vandaag heb ik gewerkt aan verschillende updates en verbeteringen:
+
+- **Dermapura Emulator**: Verder gewerkt aan de emulator voor Dermapura.
+- **Digital Garden Tweaks**: Kleine aanpassingen en optimalisaties doorgevoerd.
+- **Nieuwe Sectie: Cool Stuff** 🚀: Een nieuwe sectie toegevoegd aan mijn Digital Garden waar ik interessante projecten en ontdekkingen deel.
+- **Algemene Updates**: Wat algemene verbeteringen en fixes doorgevoerd.
+
+## 06-03-2025
+Vandaag stond vooral in het teken van een specifieke request:
+
+- **Vacature-update: "Dit wordt jouw team"** 👥  
+  - Een CMS gebouwd waarmee je kunt zien welk team je krijgt als je op een vacature solliciteert.
+  - Swiper.js geïntegreerd om de weergave visueel aantrekkelijk en dynamisch te maken.
+
+Daarnaast wat kleine aanpassingen en optimalisaties tussendoor.
+
+
 
 
 
