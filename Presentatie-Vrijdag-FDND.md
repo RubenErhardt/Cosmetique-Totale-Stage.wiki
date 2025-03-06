@@ -29,6 +29,7 @@
 - **Efficiënte event-handling** geschreven voor betere UX  
 
 🔗 https://github.com/user-attachments/assets/94a7ee5d-9717-42aa-af6c-a470e32ed816
+https://digitalgarden-rubenerhardt.netlify.app/cool-stuff
 
 ---
 
