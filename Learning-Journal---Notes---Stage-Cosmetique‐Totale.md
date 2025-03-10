@@ -832,6 +832,9 @@ Hierdoor update die automatisch, ik ga nog wel een user test doen
 </script>
 ```
 
+We willen eigenlijk real time updates hebben 
+https://firebase.google.com/docs/database/web/read-and-write
+
 
 
 
