@@ -685,14 +685,7 @@ https://www.drafthorseai.com/post/webflow-firebase-database
   import { getDatabase, ref, get, set } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-database.js";
 
   const firebaseConfig = {
-    apiKey: "AIzaSyBWzVGNkCMoiJ3efpchMhrHu8euGQDwDLQ",
-    authDomain: "webflow-counter.firebaseapp.com",
-    databaseURL: "https://webflow-counter-default-rtdb.europe-west1.firebasedatabase.app",
-    projectId: "webflow-counter",
-    storageBucket: "webflow-counter.appspot.com",
-    messagingSenderId: "937152512702",
-    appId: "1:937152512702:web:e02c213743aa9a600f14ef",
-    measurementId: "G-L15PYRGXDC"
+   "geheime dingetjes"
   };
 
   const app = initializeApp(firebaseConfig);
