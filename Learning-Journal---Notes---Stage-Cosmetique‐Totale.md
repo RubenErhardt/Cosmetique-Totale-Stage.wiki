@@ -733,6 +733,105 @@ https://www.drafthorseai.com/post/webflow-firebase-database
 
 Hierdoor update die automatisch, ik ga nog wel een user test doen
 
+```
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js";
+  import { getDatabase, ref, get, set, push } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBWzVGNkCMoiJ3efpchMhrHu8euGQDwDLQ",
+    authDomain: "webflow-counter.firebaseapp.com",
+    databaseURL: "https://webflow-counter-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "webflow-counter",
+    storageBucket: "webflow-counter.appspot.com",
+    messagingSenderId: "937152512702",
+    appId: "1:937152512702:web:e02c213743aa9a600f14ef",
+    measurementId: "G-L15PYRGXDC"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+  const counterRef = ref(db, 'counter'); 
+  const submissionsRef = ref(db, 'submissions'); 
+
+
+  function fetchCounter() {
+      get(counterRef).then((snapshot) => {
+          if (snapshot.exists()) {
+              document.getElementById("counter").innerText = snapshot.val();
+          } else {
+              document.getElementById("counter").innerText = "Keine Daten";
+          }
+      }).catch((error) => {
+          console.error("Fehler beim Abrufen des Counters:", error);
+      });
+  }
+
+
+  function submitForm(event) {
+      event.preventDefault(); 
+
+      const form = document.getElementById("contact-form");
+      const submitBtn = document.getElementById("submit-btn");
+
+
+      if (!form.checkValidity()) {
+          alert("Bitte füllen Sie alle erforderlichen Felder aus.");
+          return;
+      }
+
+     
+      submitBtn.disabled = true;
+
+   
+      const formData = {
+          treatment: document.getElementById("treatment").value,
+          firstName: document.getElementById("first-name").value,
+          lastName: document.getElementById("last-name").value,
+          phone: document.getElementById("phone").value,
+          email: document.getElementById("email").value,
+          message: document.getElementById("message").value,
+          timestamp: new Date().toISOString() 
+      };
+
+
+      get(counterRef).then((snapshot) => {
+          if (snapshot.exists()) {
+              let currentValue = snapshot.val();
+              if (currentValue > 0) {
+                  let newValue = currentValue - 1;
+                  
+                  set(counterRef, newValue).then(() => {
+                      document.getElementById("counter").innerText = newValue;
+                  }).catch((error) => {
+                      console.error("Fehler beim Aktualisieren des Counters:", error);
+                  });
+
+               
+                  push(submissionsRef, formData).then(() => {
+                      console.log("Formulardaten gespeichert:", formData);
+                    
+                      window.location.href = "/erfolgreich-gesendet-plain";
+                  }).catch((error) => {
+                      console.error("Fehler beim Speichern der Formulardaten:", error);
+                  });
+
+              } else {
+                  alert("Keine Plätze mehr verfügbar!");
+                  submitBtn.disabled = false; 
+              }
+          }
+      }).catch((error) => {
+          console.error("Fehler beim Abrufen des Counters:", error);
+          submitBtn.disabled = false; 
+      });
+  }
+
+  document.getElementById("contact-form").addEventListener("submit", submitForm);
+  fetchCounter(); 
+</script>
+```
+
 
 
 
