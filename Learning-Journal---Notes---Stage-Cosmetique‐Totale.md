@@ -607,6 +607,139 @@ Vandaag stond vooral in het teken van een specifieke request:
 
 Daarnaast wat kleine aanpassingen en optimalisaties tussendoor.
 
+## 10-03
+Werken met firebase en webflow. Ik heb als opdracht gekregen om een manier te vinden, om wanneer een gebruiker op submit klikt, er een nummertje omlaag gaat. Dit nummertje moet voor elke gebruiker t zelfde zijn. En ook goed naar beneden gaan. Ik heb hulp aan Nino gevraagd wat een goede oplossing zou zijn. We hebben niet echt een database ter beschikking op het moment, dus we zijn achter de oplossing gekomen om firebase te gebruiken. Ik heb firebase met webflow combinatie gebruikt. Het was eerst even zoeken maar ben eruit gekomen, met behulp van documentatie en chatgpt.
+https://www.drafthorseai.com/post/webflow-firebase-database
+
+![image](https://github.com/user-attachments/assets/831d1f31-e197-448a-8adc-d07ed5ca1a06)
+
+# Firebase Teller in Webflow
+
+## 1. Firebase project opzetten
+1. Ga naar [Firebase Console](https://console.firebase.google.com/) en log in.
+2. Klik op **"Project toevoegen"** en geef het een naam (bijv. *Webflow Counter*).
+3. Kies een regio en klik op **"Project maken"**.
+4. Wacht tot het project is aangemaakt en klik op **"Doorgaan"**.
+
+---
+
+## 2. Realtime Database instellen
+1. Ga in de Firebase Console naar **"Build" → "Realtime Database"**.
+2. Klik op **"Database maken"**.
+3. Kies de locatie (bijv. *europe-west1*).
+4. Selecteer **"Start in testmodus"** en klik op **"Activeren"**.
+
+---
+
+## 3. Data toevoegen aan de database
+1. Ga naar het **"Data"**-tabblad van de Realtime Database.
+2. Klik op **"+" of "Add child"** om een nieuwe sleutel toe te voegen.
+3. Voeg de sleutel **`counter`** toe met de waarde **100**.
+
+   **Structuur in Firebase:**
+   ```json
+   {
+     "counter": 100
+   }
+   ```
+
+---
+
+## 4. API-configuratie ophalen
+1. Ga naar **"Instellingen"** (tandwiel rechtsboven) → **"Projectinstellingen"**.
+2. Scroll naar **"Je apps"** en klik op **"Web" (</>)**.
+3. Geef je app een naam en klik op **"Registreren"**.
+4. Kopieer de **Firebase-configuratie** (apiKey, authDomain, databaseURL, etc.).
+
+---
+
+## 5. Webflow instellen
+1. Ga naar **Webflow** en open je project.
+2. Voeg een **HTML Embed**-element toe in Webflow.
+3. Plaats hierin het Firebase JavaScript-script en code voor de teller.
+
+---
+
+## 6. Teller laten dalen bij een klik
+1. Laad de tellerwaarde uit Firebase bij het laden van de pagina.
+2. Voeg een knop toe aan Webflow (bijv. "Verlaag teller").
+3. Koppel een klik-event aan de knop om de waarde in Firebase met **1 te verlagen**.
+4. Update de waarde in de UI nadat deze is aangepast.
+
+---
+
+## 7. Testen en debuggen
+1. **Publiceer de Webflow-pagina** en controleer of de teller correct werkt.
+2. **Klik op de knop** en check of de waarde in Firebase **met 1 verlaagt**.
+3. Als het niet werkt:
+   - Open de **console in de browser** (F12 → Console) en check op fouten.
+   - Controleer of je database **openbaar toegankelijk** is in testmodus.
+   - Kijk in Firebase of de teller daadwerkelijk verandert.
+
+---
+
+```
+<script type="module">
+
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js";
+  import { getDatabase, ref, get, set } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBWzVGNkCMoiJ3efpchMhrHu8euGQDwDLQ",
+    authDomain: "webflow-counter.firebaseapp.com",
+    databaseURL: "https://webflow-counter-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "webflow-counter",
+    storageBucket: "webflow-counter.appspot.com",
+    messagingSenderId: "937152512702",
+    appId: "1:937152512702:web:e02c213743aa9a600f14ef",
+    measurementId: "G-L15PYRGXDC"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+
+  const counterElement = document.getElementById("counter-value");
+  const button = document.getElementById("decrease-button");
+
+  function fetchCounter() {
+    const counterRef = ref(db, "counter"); 
+    get(counterRef).then((snapshot) => {
+      if (snapshot.exists()) {
+        counterElement.textContent = snapshot.val();
+      } else {
+        console.log("Geen data gevonden, instellen op 100");
+        set(counterRef, 100); 
+        counterElement.textContent = 100;
+      }
+    }).catch((error) => {
+      console.error("Fout bij ophalen van data:", error);
+    });
+  }
+
+  function decreaseCounter() {
+    const counterRef = ref(db, "counter");
+    get(counterRef).then((snapshot) => {
+      if (snapshot.exists()) {
+        let newValue = snapshot.val() - 1; 
+        set(counterRef, newValue) 
+          .then(() => {
+            counterElement.textContent = newValue; 
+          })
+          .catch((error) => {
+            console.error("Fout bij bijwerken van teller:", error);
+          });
+      }
+    });
+  }
+
+  button.addEventListener("click", decreaseCounter);
+
+  fetchCounter();
+</script>
+```
+
+Hierdoor update die automatisch, ik ga nog wel een user test doen
+
 
 
 
