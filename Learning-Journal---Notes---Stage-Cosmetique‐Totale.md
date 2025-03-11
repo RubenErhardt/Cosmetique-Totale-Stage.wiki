@@ -1033,7 +1033,14 @@ https://modularfirebase.web.app/reference/database.onvalue
 
 https://github.com/user-attachments/assets/4a927326-33b8-42eb-b569-eca3ecc268eb
 
+## 11-03
+Vandaag heb ik een **countdowntimer** gemaakt en verder gewerkt aan **Digital Garden** en **Webflow**. Daarnaast heb ik **Van Lennep Kliniek** geholpen met een specifieke **CMS-opzet** en daar een **swiper** aan gekoppeld. 🚀
 
+![image](https://github.com/user-attachments/assets/c4923ae0-a4fc-43e4-8712-b1aae8898ca3)
+
+![Screenshot 2025-03-11 141443](https://github.com/user-attachments/assets/d4301aab-c07a-436a-becd-1ba4d2090ca3)
+
+![Screenshot 2025-03-11 141450](https://github.com/user-attachments/assets/ab112458-c42e-47ad-9fcb-bc57f930391b)
 
 
 
