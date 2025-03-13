@@ -1047,10 +1047,11 @@ Vandaag heb ik de recruitment empty state ontworpen en geïmplementeerd, zodat e
 Make.com begrijpen en hoe het samenwerkt met Webflow en de automatisering van Mailchimp. Daarnaast moest ik twee componenten maken, maar doordat mijn Teams niet goed werkte, ontstond er wat miscommunicatie. Uiteindelijk toch een stuk verder gekomen!
 
 ## 13-03
+Vandaag heb ik componenten voor Van Lennep gemaakt, waaronder een Hydrafacial-menu en een Booster-menu. Daarnaast heb ik een actiepagina opgezet en gekoppeld aan het CMS, zodat het team van Van Lennep eenvoudig kortingen en acties kan beheren zonder gedoe. Alles is volledig responsive, zodat het op elk apparaat goed werkt. ✅🚀
 
-
-
-
+https://vanlennepkliniek.webflow.io/aanbiedingen
+![Screenshot 2025-03-13 112743](https://github.com/user-attachments/assets/e1753c00-fa20-482d-92f1-6b842ead4b1d)
+![image](https://github.com/user-attachments/assets/db8815da-2f87-4c12-8419-7bde1bb818f8)
 
 
 
