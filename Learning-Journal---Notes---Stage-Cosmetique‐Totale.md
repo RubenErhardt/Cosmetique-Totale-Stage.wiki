@@ -1042,6 +1042,13 @@ Vandaag heb ik een **countdowntimer** gemaakt en verder gewerkt aan **Digital Ga
 
 ![Screenshot 2025-03-11 141450](https://github.com/user-attachments/assets/ab112458-c42e-47ad-9fcb-bc57f930391b)
 
+## 12-03
+Vandaag heb ik de recruitment empty state ontworpen en geïmplementeerd, zodat er een nette en functionele fallback is wanneer er geen vacatures beschikbaar zijn. Daarnaast heb ik de LP-filter voor Van Lennep gebouwd, waarmee bezoekers gemakkelijker kunnen filteren op specifieke behandelingen. Tot slot heb ik een bug gefixt die ontstond bij de swipers als gevolg van het LP-filter, zodat alles weer soepel werkt. ✅
+Make.com begrijpen en hoe het samenwerkt met Webflow en de automatisering van Mailchimp. Daarnaast moest ik twee componenten maken, maar doordat mijn Teams niet goed werkte, ontstond er wat miscommunicatie. Uiteindelijk toch een stuk verder gekomen!
+
+## 13-03
+
+
 
 
 
