@@ -1079,6 +1079,31 @@ Wanneer een actie in Webflow CMS zijn einddatum bereikt, verwijdert Make deze au
 ✅ Volledig geautomatiseerd → Geen fouten, geen vergeten acties
 ✅ Schaalbaar → Kan worden uitgebreid naar andere Webflow CMS-items
 
+🔹 Automatische Social Media Posts bij Nieuwe Acties in Webflow met Make
+🎯 Probleemstelling
+Momenteel moeten nieuwe acties in Webflow handmatig worden gepromoot op social media, wat leidt tot:
+❌ Vertragingen in communicatie → Acties worden niet direct gepost
+❌ Handmatige invoer → Kans op fouten of inconsistente berichten
+❌ Extra werk voor marketing → Tijd die bespaard kan worden
+
+💡 Oplossing: Automatisch een social media bericht plaatsen wanneer een nieuwe actie wordt toegevoegd in Webflow CMS met Make.
+
+🚀 Hoe werkt de automatisering?
+Stap 1: Een nieuwe actie wordt toegevoegd in Webflow CMS
+Stap 2: Make detecteert de nieuwe actie en haalt de gegevens op
+Stap 3: Make genereert automatisch een social media bericht
+Stap 4: Het bericht wordt gepost op Instagram, Facebook en LinkedIn
+✅ Directe promotie van nieuwe acties → Geen vertraging
+✅ Volledig geautomatiseerd → Geen handmatige tussenkomst nodig
+✅ Consistente branding → Voorkomt fouten in copy of visuals
+
+🎯 Voordelen van deze automatisering
+✅ Bespaart tijd → Geen handmatig social media beheer
+✅ Acties altijd up-to-date → Nieuwe aanbiedingen direct zichtbaar
+✅ Minder kans op fouten → Automatische formatting en visuals
+✅ Consistentie in branding → Zelfde stijl en tone of voice op alle platforms
+
+
 
 
 
