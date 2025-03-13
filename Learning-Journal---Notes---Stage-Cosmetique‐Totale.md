@@ -1053,6 +1053,31 @@ https://vanlennepkliniek.webflow.io/aanbiedingen
 ![Screenshot 2025-03-13 112743](https://github.com/user-attachments/assets/e1753c00-fa20-482d-92f1-6b842ead4b1d)
 ![image](https://github.com/user-attachments/assets/db8815da-2f87-4c12-8419-7bde1bb818f8)
 
+Voorstel automatisering acties
+🔹 Automatische Verwijdering van Acties in Webflow met Make
+🎯 Probleemstelling
+Momenteel gebeurd er niks met verlopen acties in Webflow. Dit zorgt voor:
+❌ Ophoping van oude acties in Webflow CMS
+❌ Handmatig opruimen nodig door het team
+❌ Overzichtsproblemen bij het beheren van lopende acties
+
+💡 Oplossing: Automatisch verlopen acties verwijderen uit Webflow CMS met Make.
+
+🚀 Hoe werkt de automatisering?
+Wanneer een actie in Webflow CMS zijn einddatum bereikt, verwijdert Make deze automatisch, zonder handmatige tussenkomst.
+
+🔹 Stap 1: Make checkt elke dag of een actie is verlopen
+🔹 Stap 2: Als de einddatum is verstreken, wordt het item opgezocht in Webflow CMS
+🔹 Stap 3: Make verwijdert het CMS-item permanent
+🔹 Stap 4: Webflow publiceert automatisch de bijgewerkte CMS-lijst
+
+✅ Resultaat: Geen oude, inactieve acties meer in Webflow, minder onderhoud, en een schonere database!
+
+🎯 Voordelen van deze automatisering
+✅ Geen handmatig opruimen meer → Meer tijd voor belangrijkere taken
+✅ CMS blijft schoon en overzichtelijk → Geen overbodige data
+✅ Volledig geautomatiseerd → Geen fouten, geen vergeten acties
+✅ Schaalbaar → Kan worden uitgebreid naar andere Webflow CMS-items
 
 
 
