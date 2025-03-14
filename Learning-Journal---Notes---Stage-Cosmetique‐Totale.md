@@ -1103,6 +1103,48 @@ Stap 4: Het bericht wordt gepost op Instagram, Facebook en LinkedIn
 ✅ Minder kans op fouten → Automatische formatting en visuals
 ✅ Consistentie in branding → Zelfde stijl en tone of voice op alle platforms
 
+## 14-03 
+
+- Doorgegaan met derma pura redesign 
+- voorstel gekregen opdracht david google bussiness api 
+
+briefing:
+
+Inleiding
+Voor een efficiënte opvolging van negatieve Google-reviews (4<) wordt een geautomatiseerd systeem opgezet in Make. Dit systeem reageert automatisch op reviews, stuurt een e-mail met een klachtenformulier naar de klant en leidt klachten naar de juiste verantwoordelijke. Alle klachten worden gelogd in een centrale database voor monitoring en analyse.
+Doelstelling
+Automatische verwerking van negatieve reviews zonder handmatige tussenkomst.
+Consistente en professionele klantcommunicatie via automatische reacties en e-mails.
+Efficiënte klachtenafhandeling door routering naar de juiste verantwoordelijke per locatie.
+Logging en rapportage van klachten in een centrale database voor inzicht en verbeteringen.
+Werkwijze
+Scraping van Google Reviews
+Automatisch ophalen en filteren van reviews 4< sterren via Google My Business API
+Automatische Review-reactie
+Standaardreactie op negatieve reviews met verwijzing naar het klachtenformulier.
+E-mail naar Klant
+Indien beschikbaar, wordt het e-mailadres van de reviewer opgehaald en een e-mail met klachtenformulier verstuurd.
+Dynamische Routering van Klachten
+Klachten worden op basis van locatie automatisch doorgestuurd naar de juiste verantwoordelijke en centrale klachtenmail.
+Logging & Rapportage
+Elke klacht wordt automatisch opgeslagen in een Google Sheet met gegevens zoals datum, klantgegevens (indien beschikbaar), locatie, klachtinhoud, verantwoordelijke en status.
+ 
+Benodigdheden
+✅ Tools & Integraties:
+Google My Business API
+Make (Automatisering) voor reacties, e-mails en routering
+E-mail automation tool cm.com
+Klachtenformulier Webflow klachtenformulier
+Google Sheets voor klachtregistratie en tracking
+ 
+ 
+Gewenst resultaat
+✔ Volledige automatisering van reviewbeheer en klachtenopvolging
+✔ Snelle en professionele opvolging van negatieve ervaringen
+✔ Efficiënte routering naar de juiste verantwoordelijke per locatie
+✔ Centrale logging van klachten voor monitoring en optimalisatie
+✔ Verbeterde klanttevredenheid en reputatiemanagement 
+
 
 
 
