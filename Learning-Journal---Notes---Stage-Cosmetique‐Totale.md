@@ -1145,6 +1145,12 @@ Gewenst resultaat
 ✔ Centrale logging van klachten voor monitoring en optimalisatie
 ✔ Verbeterde klanttevredenheid en reputatiemanagement 
 
+## 17-03 
+Vandaag ga ik aan de slag met de opdracht voor automatische reviews. De briefing is afgerond en goedgekeurd, de opdracht is helder en we kunnen van start. We beginnen met onderzoek en werken vervolgens aan de uitvoering. 🚀
+
+![image](https://github.com/user-attachments/assets/3df85f89-ae1a-46b4-a7c1-883231c6d18e)
+
+
 
 
 
