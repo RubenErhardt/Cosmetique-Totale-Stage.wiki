@@ -1152,6 +1152,12 @@ Vandaag ga ik aan de slag met de opdracht voor automatische reviews. De briefing
 
 Er is een bussiness api voor nodig op aanvraag, aangezien het met gevoelige data is. Ik ben wel al verder onderzoek en voorbereidingen aan het treffen zodra ik wel toegang heb tot de api. 
 
+Vandaag heb ik gewerkt aan een bug in de Swiper-implementatie, waarbij de scrollbar en de automatische beweging van de slides niet consistent functioneerden. Ik heb verschillende optimalisaties doorgevoerd om de functionaliteit soepeler te laten verlopen en visuele glitches te verminderen.
+
+Daarnaast heb ik verder nagedacht over de Google Business API-integratie en een officiële toegangsaanvraag bij Google ingediend. Dit is een belangrijke stap in het automatiseren van de reviewverwerking en het stroomlijnen van klachtenafhandeling.
+
+Verder ben ik doorgegaan met het omzetten van de Dermapura-pagina’s naar de Cosmetique Totale-stijl. Dit proces verloopt volgens planning en ik zorg ervoor dat de content goed wordt geïntegreerd binnen de bestaande structuur.
+
 
 
 
