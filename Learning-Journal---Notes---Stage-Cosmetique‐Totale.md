@@ -1150,6 +1150,8 @@ Vandaag ga ik aan de slag met de opdracht voor automatische reviews. De briefing
 
 ![image](https://github.com/user-attachments/assets/3df85f89-ae1a-46b4-a7c1-883231c6d18e)
 
+Er is een bussiness api voor nodig op aanvraag, aangezien het met gevoelige data is. Ik ben wel al verder onderzoek en voorbereidingen aan het treffen zodra ik wel toegang heb tot de api. 
+
 
 
 
