@@ -1158,6 +1158,7 @@ Daarnaast heb ik verder nagedacht over de Google Business API-integratie en een 
 
 Verder ben ik doorgegaan met het omzetten van de Dermapura-pagina’s naar de Cosmetique Totale-stijl. Dit proces verloopt volgens planning en ik zorg ervoor dat de content goed wordt geïntegreerd binnen de bestaande structuur.
 
+## 18-03
 
 
 
