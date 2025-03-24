@@ -1169,6 +1169,12 @@ Verder ben ik doorgegaan met het omzetten van de Dermapura-pagina’s naar de Co
 - Contentmigratie: Content van Dermapura overgezet naar Cosmetique Totale stijl.
 - Teamoverleg: door met van lennep gepraat wat wel of niet wouden, feedback verwerkt
 
+## 24-03
+
+Vandaag heb ik verder gewerkt aan de taken voor Van Lennep. De video slider is succesvol aan de praat gekregen en werkt nu zoals bedoeld. Daarnaast heb ik geholpen met het oplossen van bugs op de Franse pagina van Cosmetique Totale, zoals het fixen van de swiper en de mobiele swipe-functionaliteit. Verder heb ik ook nog wat andere kleine dingetjes opgepakt en opgelost.
+
+Ik had vandaag ook een 1-op-1 gesprek met Daniek over mijn voortgang en werkzaamheden. Daarnaast had ik tijdens een gesprek met Nino gevraagd wat hij van mijn werk vond. Hij gaf aan dat ik mijn werk goed oppak en dat hij tevreden is met wat ik lever. Wel gaf hij als tip mee dat ik soms beter de setting moet aanvoelen. In 1-op-1 gesprekken kunnen we wat speelser zijn, maar in grotere organisaties is het belangrijk om soms wat professioneler te zijn. Ik vond dit een goede en nuttige tip waar ik zeker wat mee ga doen.
+
 
 
 
