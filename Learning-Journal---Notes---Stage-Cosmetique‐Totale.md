@@ -1160,6 +1160,17 @@ Verder ben ik doorgegaan met het omzetten van de Dermapura-pagina’s naar de Co
 
 ## 18-03
 
+## 19-03
+- Webflow: vanlennep teampagina gemaakt, redesigned en bux gefixt. cms aangemaakt en samen gewerkt met de meiden van van lennep
+- Codeoptimalisatie: Verbeteringen doorvoeren in JavaScript voor betere prestaties.
+- Testen: Functionaliteiten getest op verschillende apparaten en browsers.
+
+## 20-03
+- Contentmigratie: Content van Dermapura overgezet naar Cosmetique Totale stijl.
+- Teamoverleg: door met van lennep gepraat wat wel of niet wouden, feedback verwerkt
+
+
+
 
 
 
