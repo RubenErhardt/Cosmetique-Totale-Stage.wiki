@@ -26,5 +26,4 @@ Betere Gebruikerservaring: Door de interactie binnen één pagina te houden, bli
 
 Consistentie met Cosmetique Totale Stijl: De interactie sluit visueel en functioneel aan bij de stijl van Cosmetique Totale.
 
-
-
+(live demo)
