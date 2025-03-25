@@ -1175,6 +1175,20 @@ Vandaag heb ik verder gewerkt aan de taken voor Van Lennep. De video slider is s
 
 Ik had vandaag ook een 1-op-1 gesprek met Daniek over mijn voortgang en werkzaamheden. Daarnaast had ik tijdens een gesprek met Nino gevraagd wat hij van mijn werk vond. Hij gaf aan dat ik mijn werk goed oppak en dat hij tevreden is met wat ik lever. Wel gaf hij als tip mee dat ik soms beter de setting moet aanvoelen. In 1-op-1 gesprekken kunnen we wat speelser zijn, maar in grotere organisaties is het belangrijk om soms wat professioneler te zijn. Ik vond dit een goede en nuttige tip waar ik zeker wat mee ga doen.
 
+## 25-03 
+Section met stats en tekst uitgelijnd en opgeschoond zonder styling.
+
+Structuur verbeterd van HTML/CSS code, semantisch gemaakt zonder onnodige opmaak.
+
+Doorgegaan met het CMS van de recruitment kliniek.
+
+Twee gesprekken gehad met Van Lennep Kliniek waar een aantal verbeterpunten zijn uitgekomen.
+
+https://c0974cosmetiquetotale-my.sharepoint.com/:w:/r/personal/stagiair_cosmetique-totale_nl/_layouts/15/Doc.aspx?sourcedoc=%7BD67C02C2-F405-4DF3-9AC7-EDDF41914E58%7D&file=Feedback%20sessie%20pagina%27s%20artsen.docx&action=default&mobileredirect=true
+
+![image](https://github.com/user-attachments/assets/1e748e92-8739-4b33-ad75-d92d0264fcde)
+
+
 
 
 
