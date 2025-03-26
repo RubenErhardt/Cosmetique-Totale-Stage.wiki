@@ -48,9 +48,20 @@ Tijdens mijn stage kreeg ik de ruimte om aan mijn eigen projecten te werken, zoa
 - Loggen van klachten in een centrale database.  
 - [Link toevoegen]
 
+## SVG Hover Project
+- Een interactieve SVG gemaakt waarbij specifieke delen oplichten bij hover.  
+- Hover-interacties gekoppeld aan dynamische kaarten met beschrijvingen.  
+- Efficiënte structuur gebruikt met JavaScript en Webflow.  
+- [Link toevoegen]
+
+## FAQ Bug Fix (20+ Limiet Webflow)
+- Probleem opgelost waarbij Webflow geen meer dan 20 items in een lijst kon weergeven.  
+- Javascriptoplossing geschreven om dit te omzeilen en alle items correct weer te geven.  
+- [Link toevoegen]
+
 ## Algemene Samenwerking
 - Veel overleg met Nino, Daniek, David en externe bedrijven.  
 - Feedback verwerken en aanpassingen doorvoeren waar nodig.  
 - Impactvolle verbeteringen doorvoeren voor verschillende systemen en websites.  
 
-Dit verslag geeft een overzicht van de belangrijkste dingen die ik tot nu toe tijdens mijn stage heb gedaan. Bij elk project komt steeds nieuwe kennis en ervaring kijken, wat mijn werk bij Cosmetique Totale leerzaam en uitdagend maakt. 
+Dit verslag geeft een overzicht van de belangrijkste dingen die ik tot nu toe tijdens mijn stage heb gedaan. Bij elk project komt steeds nieuwe kennis en ervaring kijken, wat mijn werk bij Cosmetique Totale leerzaam en uitdagend maakt.
