@@ -38,16 +38,14 @@ Consistentie met Cosmetique Totale Stijl: De interactie sluit visueel en functio
 
 ### Feedback 
 Positieve punten
-Gebruiksvriendelijkheid: De interactieve SVG Hover Navigatie biedt een vloeiende en eenvoudige manier om de juiste behandelingen te vinden zonder dat gebruikers door meerdere pagina’s hoeven te navigeren.
+- Gebruiksvriendelijkheid: De interactieve SVG Hover Navigatie biedt een vloeiende en eenvoudige manier om de juiste behandelingen te vinden zonder dat gebruikers door meerdere pagina’s hoeven te navigeren.
 
-Toegankelijkheid: Het systeem werkt niet alleen met hover-effecten, maar ook via klikbare knoppen. Dit maakt het bruikbaar voor mobiele gebruikers en mensen met verschillende apparaten.
+- Toegankelijkheid: Het systeem werkt niet alleen met hover-effecten, maar ook via klikbare knoppen. Dit maakt het bruikbaar voor mobiele gebruikers en mensen met verschillende apparaten. Ook kan je beide kanten op, je kan over de svg hoveren, maar ook over de knopen en visa versa. 
 
 Efficiënte navigatie: Gebruikers kunnen sneller schakelen tussen Man, Vrouw en Transgender, wat zorgt voor een prettigere gebruikerservaring en mogelijk hogere conversie.
 
 Verbeterpunten
-Gebruikersfeedback verzamelen: Om te controleren of deze oplossing optimaal werkt, zou een korte test met een groep gebruikers nuttig zijn.
-
-Visuele consistentie: Controleer of de knoppen en pop-ups een uniforme stijl hebben die aansluit bij de rest van de website. Kleine visuele inconsistenties kunnen afleiden van de gebruikservaring.
+Gebruikersfeedback verzamelen: Om te controleren of deze oplossing werkt, zou een korte test met een groep gebruikers nuttig zijn.
 
 Navigatie-instructies: Zorg ervoor dat het voor de gebruiker duidelijk is hoe de interactieve navigatie werkt, bijvoorbeeld door een korte instructie of visuele hint.
 
