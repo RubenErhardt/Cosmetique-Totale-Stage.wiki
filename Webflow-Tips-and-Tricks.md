@@ -7,7 +7,6 @@
 - Gebruik zoveel mogelijk **componenten** om herbruikbaarheid te waarborgen.  
 - Probeer **variabelen** te gebruiken om kleuren en fonts consistent te houden.  
 - Kijk uit voor **dubbele classes op meerdere pagina's**; houd je classes overzichtelijk.  
-- [Structuring Webflow Projects](https://www.youtube.com/watch?v=Wz0o-Bm7ML8)  
 - [Webflow Combo Classes Explained](https://university.webflow.com/lesson/combo-classes)  
 
 ---
