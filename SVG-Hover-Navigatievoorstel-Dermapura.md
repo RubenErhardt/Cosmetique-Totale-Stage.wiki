@@ -42,10 +42,10 @@ Positieve punten
 
 - Toegankelijkheid: Het systeem werkt niet alleen met hover-effecten, maar ook via klikbare knoppen. Dit maakt het bruikbaar voor mobiele gebruikers en mensen met verschillende apparaten. Ook kan je beide kanten op, je kan over de svg hoveren, maar ook over de knopen en visa versa. 
 
-Efficiënte navigatie: Gebruikers kunnen sneller schakelen tussen Man, Vrouw en Transgender, wat zorgt voor een prettigere gebruikerservaring en mogelijk hogere conversie.
+- Efficiënte navigatie: Gebruikers kunnen sneller schakelen tussen Man, Vrouw en Transgender, wat zorgt voor een prettigere gebruikerservaring en mogelijk hogere conversie.
 
 Verbeterpunten
-Gebruikersfeedback verzamelen: Om te controleren of deze oplossing werkt, zou een korte test met een groep gebruikers nuttig zijn.
+- Gebruikersfeedback verzamelen: Om te controleren of deze oplossing werkt, zou een korte test met een groep gebruikers nuttig zijn.
 
-Navigatie-instructies: Zorg ervoor dat het voor de gebruiker duidelijk is hoe de interactieve navigatie werkt, bijvoorbeeld door een korte instructie of visuele hint.
+- Navigatie-instructies: Zorg ervoor dat het voor de gebruiker duidelijk is hoe de interactieve navigatie werkt, bijvoorbeeld door een korte instructie of visuele hint.
 
