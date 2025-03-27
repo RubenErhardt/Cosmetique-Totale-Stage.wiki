@@ -6,6 +6,9 @@ Ik heb een interactieve navigatie-oplossing ontwikkeld waarbij bezoekers via Ã©Ã
 
 ![image](https://github.com/user-attachments/assets/355e34aa-ecc2-4dd6-9c34-e051f0d975e2)
 
+![Frame 2](https://github.com/user-attachments/assets/10a1b144-29bc-4277-b058-ac985c1f3263)
+
+
 
 ## Hoe werkt het?
 ### SVG Hover Navigatie:
