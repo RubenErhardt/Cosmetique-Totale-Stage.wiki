@@ -1188,6 +1188,10 @@ https://c0974cosmetiquetotale-my.sharepoint.com/:w:/r/personal/stagiair_cosmetiq
 
 ![image](https://github.com/user-attachments/assets/1e748e92-8739-4b33-ad75-d92d0264fcde)
 
+## 30-03 
+Gisteren heb ik een opstartje gemaakt aan thecheatsheet en wat basis opgezet. Daarnaast heb ik Frankrijk geholpen waar nodig en ben ik ook verder gegaan met de contentmigratie van Dermapura. Tot slot heb ik ook nog wat gewerkt aan de SVG-structuur.
+
+## 01-04
 
 
 
