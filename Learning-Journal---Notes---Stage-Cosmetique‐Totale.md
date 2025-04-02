@@ -1191,7 +1191,22 @@ https://c0974cosmetiquetotale-my.sharepoint.com/:w:/r/personal/stagiair_cosmetiq
 ## 30-03 
 Gisteren heb ik een opstartje gemaakt aan thecheatsheet en wat basis opgezet. Daarnaast heb ik Frankrijk geholpen waar nodig en ben ik ook verder gegaan met de contentmigratie van Dermapura. Tot slot heb ik ook nog wat gewerkt aan de SVG-structuur.
 
-## 01-04
+## 01-04 + 02-04
+
+1 en 2 april stonden in het teken van het nieuwe blogdesign voor Van Lennep.
+Op 1 april heb ik in Figma verschillende designopties uitgewerkt, inclusief uitleg per variant om de keuzes te onderbouwen. Op 2 april ben ik begonnen met de implementatie in Webflow en heb ik de basisstructuur opgezet. Eerste opzet ziet er al veelbelovend uit!
+
+https://vanlennepkliniek.webflow.io/media/wat-is-een-ozempic-face
+### Nieuw:
+![Screenshot 2025-04-02 120004](https://github.com/user-attachments/assets/161c003d-6ca3-498e-af38-cca02e4cf506)
+### Oud:
+![Screenshot 2025-04-02 120102](https://github.com/user-attachments/assets/6b721249-6ee6-4011-bee9-6e8b39ca6da8)
+
+### Figma 
+
+![Frame 13](https://github.com/user-attachments/assets/2d568ca5-88be-45d0-bb8f-7ffddf4e88e8)
+
+
 
 
 
