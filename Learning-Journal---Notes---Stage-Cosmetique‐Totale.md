@@ -1206,6 +1206,15 @@ https://vanlennepkliniek.webflow.io/media/wat-is-een-ozempic-face
 
 ![Frame 13](https://github.com/user-attachments/assets/2d568ca5-88be-45d0-bb8f-7ffddf4e88e8)
 
+## 03-04
+
+Vandaag heb ik me volledig gericht op het optimaliseren van de structuur in Webflow. Ik ben begonnen met het inrichten en corrigeren van de sitemap, gevolgd door het opzetten en koppelen van de juiste CMS-structuur. Vervolgens heb ik ervoor gezorgd dat alles technisch klopt binnen Webflow: van de dynamische content tot de juiste logica achter de pagina’s. Tot slot ben ik aan de slag gegaan met de styling en het finetunen van de visuele elementen zodat alles consistent en gebruiksvriendelijk is opgezet.
+
+https://github.com/user-attachments/assets/994ea347-f1f8-4349-be1a-520ab312e0b7
+
+https://www.vanlennepkliniek.nl/sitemap.xml
+
+![image](https://github.com/user-attachments/assets/3ab2f357-2415-4711-bd42-d04a2acdbb9a)
 
 
 
