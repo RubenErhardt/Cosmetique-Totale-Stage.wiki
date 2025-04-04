@@ -1216,6 +1216,19 @@ https://www.vanlennepkliniek.nl/sitemap.xml
 
 ![image](https://github.com/user-attachments/assets/3ab2f357-2415-4711-bd42-d04a2acdbb9a)
 
+## 04-04
+
+Vandaag heb ik het volgende gedaan:
+
+Ik heb een gesprek gehad met Charley over mijn stage. Het was een prettig en positief gesprek waarin we een aantal zaken rondom mijn werkzaamheden en voortgang hebben besproken.
+
+Daarnaast heb ik geholpen met de Nederlandse website. Ik heb een technische verbetering doorgevoerd rondom het formuliergedrag en de automatische scroll die Webflow standaard uitvoert na een succesvolle verzending. Dit zorgde eerder voor ongewenste layoutverspringingen, maar is nu opgelost door aangepaste JavaScript- en CSS-logica. Hierdoor blijft de gebruiker netjes op zijn plek en verschijnt het successbericht vloeiend zonder scroll-jump.
+
+Tot slot heb ik de sitemap op de site netjes gestructureerd en gebruiksvriendelijker gemaakt, inclusief zoekfunctionaliteit en visuele optimalisatie. Make logica beter gemaakt zodat er gecheckt wordt of er al een item in cms staat. 
+
+![image](https://github.com/user-attachments/assets/159c5e08-8f25-48f7-9fc1-68b35666e104)
+
+
 
 
 
