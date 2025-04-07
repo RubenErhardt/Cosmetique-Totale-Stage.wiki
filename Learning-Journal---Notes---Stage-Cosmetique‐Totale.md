@@ -1228,6 +1228,18 @@ Tot slot heb ik de sitemap op de site netjes gestructureerd en gebruiksvriendeli
 
 ![image](https://github.com/user-attachments/assets/159c5e08-8f25-48f7-9fc1-68b35666e104)
 
+## 07-04 
+
+Vandaag ben ik verder gegaan met de website van Dermapura DE. Ik heb daar verschillende onderdelen geoptimaliseerd en enkele content- en layoutaanpassingen gedaan. Daarnaast heb ik nog wat kleine aanpassingen doorgevoerd op de pagina van Van Lennep, ter voorbereiding op het gesprek dat ik morgen heb met Daniella (van Van Lennep).
+
+Ook had ik vandaag een 1-op-1 met Daniek. We hebben samen kort doorgenomen wat ik woensdag ga oppakken, in verband met mijn midterm assessment.
+
+![image](https://github.com/user-attachments/assets/cb58c2dc-49f7-4ce8-be40-d043355b9bc3)
+
+![image](https://github.com/user-attachments/assets/b1b1ee31-28b2-4163-bf43-d591c52f28fc)
+
+
+
 
 
 
