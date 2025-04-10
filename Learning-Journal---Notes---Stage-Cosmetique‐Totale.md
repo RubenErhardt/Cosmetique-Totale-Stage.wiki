@@ -1238,7 +1238,7 @@ Ook had ik vandaag een 1-op-1 met Daniek. We hebben samen kort doorgenomen wat i
 
 ![image](https://github.com/user-attachments/assets/b1b1ee31-28b2-4163-bf43-d591c52f28fc)
 
-## 10/04
+## 10-04
 Vanochtend had ik een call met Van Lennep, waarin we samen de teampagina zijn doorgelopen. Tijdens deze sessie heb ik uitgelegd hoe bepaalde onderdelen werken. Hieruit kwamen een aantal issues naar voren die ik direct heb opgepakt en opgelost. Ik wacht nog op een terugkoppeling van Daniëla hierover.
 
 Daarnaast heeft Nino een taakje van me opgepakt rondom de Elle Smart Shopping popup. Verder ben ik zelf doorgegaan met het werk aan Dermapura.
