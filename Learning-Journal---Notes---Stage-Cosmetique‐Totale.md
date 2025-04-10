@@ -1257,5 +1257,7 @@ Daarnaast heeft Nino een taakje van me opgepakt rondom de Elle Smart Shopping po
 ![Screenshot 2025-04-10 120809](https://github.com/user-attachments/assets/d0205127-a260-4bae-8e1d-038eb2f86d71)
 ![Screenshot 2025-04-10 122459](https://github.com/user-attachments/assets/fbebb925-cd45-4d52-b192-7865c3fd61f3)
 
+Ook ben ik gaan testen met react, dit is een framework die ik onder de knie will krijgen, in ieder geval een basis. 
+
 
 
