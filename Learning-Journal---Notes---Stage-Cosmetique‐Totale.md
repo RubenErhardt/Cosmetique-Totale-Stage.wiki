@@ -1238,15 +1238,24 @@ Ook had ik vandaag een 1-op-1 met Daniek. We hebben samen kort doorgenomen wat i
 
 ![image](https://github.com/user-attachments/assets/b1b1ee31-28b2-4163-bf43-d591c52f28fc)
 
+## 10/04
+Vanochtend had ik een call met Van Lennep, waarin we samen de teampagina zijn doorgelopen. Tijdens deze sessie heb ik uitgelegd hoe bepaalde onderdelen werken. Hieruit kwamen een aantal issues naar voren die ik direct heb opgepakt en opgelost. Ik wacht nog op een terugkoppeling van Daniëla hierover.
+
+Daarnaast heeft Nino een taakje van me opgepakt rondom de Elle Smart Shopping popup. Verder ben ik zelf doorgegaan met het werk aan Dermapura.
+
+![IMG_9508](https://github.com/user-attachments/assets/a95a1a16-a97f-42c6-89ad-b9ebcb08fce9)
+
+![Screenshot 2025-04-10 110730](https://github.com/user-attachments/assets/e2c5df23-49f3-4610-964a-e5cdaf4f46c0)
 
 
+![Screenshot 2025-04-10 130254](https://github.com/user-attachments/assets/ba5db768-0521-42ba-b19c-c86de36e6f08)
 
-
-
-
-
-
-
+![Screenshot 2025-04-10 112126](https://github.com/user-attachments/assets/d6f4ddc8-2a92-469c-97e5-8ce4d352a321)
+![Screenshot 2025-04-10 112454](https://github.com/user-attachments/assets/29be2fce-a2a8-43cb-8d6a-79820b4d0d0f)
+![Screenshot 2025-04-10 113117](https://github.com/user-attachments/assets/98760caa-0b77-4519-bfaa-dc5908e4bd53)
+![Screenshot 2025-04-10 113121](https://github.com/user-attachments/assets/05d81554-02a1-4fc7-a928-e80208720401)
+![Screenshot 2025-04-10 120809](https://github.com/user-attachments/assets/d0205127-a260-4bae-8e1d-038eb2f86d71)
+![Screenshot 2025-04-10 122459](https://github.com/user-attachments/assets/fbebb925-cd45-4d52-b192-7865c3fd61f3)
 
 
 
