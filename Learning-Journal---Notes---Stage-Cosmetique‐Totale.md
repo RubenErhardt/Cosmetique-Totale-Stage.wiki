@@ -1260,5 +1260,6 @@ Daarnaast heeft Nino een taakje van me opgepakt rondom de Elle Smart Shopping po
 Ook ben ik gaan testen met react, dit is een framework die ik onder de knie will krijgen, in ieder geval een basis. 
 https://github.com/RubenErhardt/mijn-eerste-react-page/wiki/REACT
 
+## 14-04
 
 
