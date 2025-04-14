@@ -1261,5 +1261,9 @@ Ook ben ik gaan testen met react, dit is een framework die ik onder de knie will
 https://github.com/RubenErhardt/mijn-eerste-react-page/wiki/REACT
 
 ## 14-04
+Vandaag heb ik de Franse injectables-pagina verder uitgewerkt en aangepast aan onze tone of voice. Daarnaast heb ik de content van Dermapura opgepakt en voortgezet in de Cosmetique Totale-stijl. Tot slot heb ik in Shopify een nieuwe collectie aangemaakt voor David, zodat we deze direct kunnen koppelen aan de juiste producten en pagina’s.
+![Screenshot 2025-04-14 164816](https://github.com/user-attachments/assets/65fc21b6-f739-4044-b675-88a7b6f41d79)
+![image](https://github.com/user-attachments/assets/8b2bd84b-d85b-4acc-900e-a2d64d112020)
+https://www.france.cosmetique-totale.com/injectables-france
 
 
