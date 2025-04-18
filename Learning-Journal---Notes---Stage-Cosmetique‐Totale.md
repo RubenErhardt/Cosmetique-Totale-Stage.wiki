@@ -1271,6 +1271,15 @@ Voor de website van Cosmetique Totale heb ik de pagina over laserontharing volle
 
 nieuw: https://laser-ontharen.webflow.io/
 
+## 18-04
+Pagina is gecheckt en volledig getest op verschillende browsers, en verschillende apparaten. Er komt nog een laatste check door Lisanne, die heeft een frisse blik. Daarna kan de pagina ingezet worden en geadverteerd worden. 
+
+![image](https://github.com/user-attachments/assets/1ddfc3a7-4f41-4fe6-a596-9334bfeaecbf)
+https://www.nederland.cosmetique-totale.com/
+
+
+
+
 
 
 
