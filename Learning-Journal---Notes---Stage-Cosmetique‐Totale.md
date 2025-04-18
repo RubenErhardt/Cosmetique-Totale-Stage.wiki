@@ -1266,4 +1266,12 @@ Vandaag heb ik de Franse injectables-pagina verder uitgewerkt en aangepast aan o
 ![image](https://github.com/user-attachments/assets/8b2bd84b-d85b-4acc-900e-a2d64d112020)
 https://www.france.cosmetique-totale.com/injectables-france
 
+## 17-04 
+Voor de website van Cosmetique Totale heb ik de pagina over laserontharing volledig redesigned én opnieuw opgebouwd. Samen met Wendy heb ik via Asana duidelijke taken opgesteld, zodat ik gestructureerd aan de slag kon. Tijdens het proces heb ik meerdere keren suggesties gedaan voor alternatieve oplossingen of visuele aanpassingen – telkens met als doel om de nieuwe pagina sterker, overzichtelijker en visueel aantrekkelijker te maken dan de bestaande versie. Het resultaat is een moderne en gebruiksvriendelijke pagina die beter aansluit op de wensen van onze klanten.
+
+nieuw: https://laser-ontharen.webflow.io/
+
+
+
+
 
