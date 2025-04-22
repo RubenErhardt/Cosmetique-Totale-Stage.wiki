@@ -9,3 +9,4 @@
 - sticky button en onscroll naarbeneden <991px van lennep NL/ENG translated
 - figma maken bedank pagina recruitment (nog maken)
 - zo bedank pagina formulier
+- artikel delen / reactie delen. artikel
