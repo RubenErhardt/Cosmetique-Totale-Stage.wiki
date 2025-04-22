@@ -6,4 +6,5 @@
 -sitemap gemaakt van lennep https://vanlennepkliniek.webflow.io/sitemap
 - make automatisering
 - figma ontwerpen
+- sticky button en onscroll naarbeneden <991px van lennep NL/ENG translated
 
