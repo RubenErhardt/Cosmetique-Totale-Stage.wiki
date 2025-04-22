@@ -3,4 +3,5 @@
 - van lennep verder met site hulp alles
 - webflow https://www.nederland.cosmetique-totale.com/ redesign
 - collorsience collecties aangemaakt
+-sitemap gemaakt van lennep https://vanlennepkliniek.webflow.io/sitemap
 
