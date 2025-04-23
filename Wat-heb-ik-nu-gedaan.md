@@ -10,3 +10,9 @@
 - figma maken bedank pagina recruitment (nog maken)
 - zo bedank pagina formulier
 - artikel delen / reactie delen. artikel
+- hulp david duitsland
+- asana taken checken
+- screenshots erbij verzamelen
+- calls teams
+- user test met verschillende mensen
+- accessible maken en pe waar ik kan 
