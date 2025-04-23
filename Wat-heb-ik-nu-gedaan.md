@@ -16,3 +16,5 @@
 - calls teams
 - user test met verschillende mensen
 - accessible maken en pe waar ik kan 
+- webflow tips and tricks
+- digital garden / opzet thecheatsheet 
