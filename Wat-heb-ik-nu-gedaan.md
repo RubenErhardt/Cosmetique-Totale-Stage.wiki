@@ -19,3 +19,6 @@
 - webflow tips and tricks
 - digital garden / opzet thecheatsheet 
 - cms opzet recruitment en hulp daphne 
+- make optimisation
+- bug modulator DE
+- recaptcha bug fixes
