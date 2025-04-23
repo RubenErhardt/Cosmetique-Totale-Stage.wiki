@@ -18,3 +18,4 @@
 - accessible maken en pe waar ik kan 
 - webflow tips and tricks
 - digital garden / opzet thecheatsheet 
+- cms opzet recruitment en hulp daphne 
