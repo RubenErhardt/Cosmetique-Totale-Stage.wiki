@@ -1282,7 +1282,7 @@ Het probleem met Make heb ik kunnen oplossen. De flows werken nu weer zoals bedo
 
 Ik heb een bedankpagina ontworpen en live gezet voor het recruitmentproces. De basis staat goed, maar ik merkte dat de captcha momenteel nog niet goed functioneert. Die bug ga ik de komende dagen verder uitzoeken.
 
-Daarnaast had ik een overleg met Daniela over Van Lennep en de Werken bij-pagina. Ze gaf een aantal concrete op- en aanmerkingen waar ik veel aan heb. Denk hierbij aan verbeterpunten in de contentstructuur, visuele accenten en de manier waarop we de werkgeverspropositie tonen.
+Daarnaast had ik een overleg met Daniela over Van Lennep en de Werken bij-pagina. Ze gaf een aantal concrete op- en aanmerkingen waar ik veel aan heb. Dit ging over margins spacing, hoe dingen eruit zagen en wat cms dingetjes
 
 Ook heb ik tussendoor nog een paar kleinere bugs gefixt die eerder in de frontend zaten. Niets groots, maar wel fijn om van het lijstje af te strepen.
 
