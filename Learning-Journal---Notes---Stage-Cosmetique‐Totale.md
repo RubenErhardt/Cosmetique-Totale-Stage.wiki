@@ -1286,6 +1286,15 @@ Daarnaast had ik een overleg met Daniela over Van Lennep en de Werken bij-pagina
 
 Ook heb ik tussendoor nog een paar kleinere bugs gefixt die eerder in de frontend zaten. Niets groots, maar wel fijn om van het lijstje af te strepen.
 
+## 23-04
+Ik heb een aantal updates doorgevoerd op de Van Lennep-website:
+
+Een slider toegevoegd op de blogpagina voor een visueel aantrekkelijker overzicht van blogposts.
+
+Aanpassingen gedaan aan de teampagina, zodat deze beter aansluit op de huisstijl en informatie overzichtelijker wordt gepresenteerd.
+
+Het captcha-probleem opgelost, zodat formulieren weer goed werken en geen foutmeldingen meer geven bij verzenden.
+
 
 
 
