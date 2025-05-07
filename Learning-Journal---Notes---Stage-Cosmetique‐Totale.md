@@ -1295,6 +1295,10 @@ Aanpassingen gedaan aan de teampagina, zodat deze beter aansluit op de huisstijl
 
 Het captcha-probleem opgelost, zodat formulieren weer goed werken en geen foutmeldingen meer geven bij verzenden.
 
+## 07-05
+
+Ik heb vandaag gewerkt aan de Webflow-website van MediDerm. Het schiet al lekker op, hij is eigenlijk bijna af. Ik heb veel pagina’s gemaakt en gevuld met content, dus het meeste staat er nu in. Op dit moment ben ik bezig met het mega-menu en de vestigingenpagina, zodat alles straks goed navigeerbaar is. Daarna ga ik alle pagina’s netjes aan elkaar linken en nog een laatste check doen. Dan is de site eigenlijk zo goed als klaar.
+
 
 
 
