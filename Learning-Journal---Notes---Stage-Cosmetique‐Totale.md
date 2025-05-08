@@ -1296,8 +1296,17 @@ Aanpassingen gedaan aan de teampagina, zodat deze beter aansluit op de huisstijl
 Het captcha-probleem opgelost, zodat formulieren weer goed werken en geen foutmeldingen meer geven bij verzenden.
 
 ## 07-05
-
 Ik heb vandaag gewerkt aan de Webflow-website van MediDerm. Het schiet al lekker op, hij is eigenlijk bijna af. Ik heb veel pagina’s gemaakt en gevuld met content, dus het meeste staat er nu in. Op dit moment ben ik bezig met het mega-menu en de vestigingenpagina, zodat alles straks goed navigeerbaar is. Daarna ga ik alle pagina’s netjes aan elkaar linken en nog een laatste check doen. Dan is de site eigenlijk zo goed als klaar.
+
+## 08-05 
+Bleek achteraf toch nog lang niet ‘bijna af’ — er moest nog behoorlijk wat gebeuren. Vandaag heb ik een compleet mega menu gebouwd dat volledig responsive werkt. Het staat inmiddels goed, maar er zitten nog wat kleine bugs in en ik moet nog goed checken of alle links kloppen. Morgen ga ik samen met Wendy en Nino de laatste dingen nalopen en afronden. Als dat gedaan is, kan de website live. 
+
+https://laser-ontharen-9f0cb1ed5b3b8f868e9e8d51.webflow.io/
+![Screenshot 2025-05-08 161436](https://github.com/user-attachments/assets/72eed950-ea0b-4699-9f81-9403cf3d3aec)
+![Screenshot 2025-05-08 161506](https://github.com/user-attachments/assets/04ed68d4-6bab-465f-8d71-e3c328954f39)
+![Screenshot 2025-05-08 161513](https://github.com/user-attachments/assets/a70e11de-a616-4b6c-aa83-71809129ca6f)
+
+
 
 
 
