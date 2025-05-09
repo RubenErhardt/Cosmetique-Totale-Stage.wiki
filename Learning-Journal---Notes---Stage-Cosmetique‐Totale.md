@@ -1309,6 +1309,11 @@ https://laser-ontharen-9f0cb1ed5b3b8f868e9e8d51.webflow.io/
 ### huidig
 ![image](https://github.com/user-attachments/assets/1c70c5c0-a20c-4c84-be39-6b1787581106)
 
+## 09-05 
+Mediderm is afgerond en Nino kan nu beginnen met testen. De inschatting was dat het ongeveer twee uur zou duren, maar uiteindelijk heeft het drie dagen in beslag genomen. Daarnaast heb ik vandaag Wendy geholpen met de nieuwe pagina en de aanpassingen die zij wilde doorvoeren. We hebben samen de pagina doorgenomen, als een soort gebruikerstest, waarbij we direct fouten hebben verbeterd en de website hebben geoptimaliseerd. Nu is het afwachten wat het effect is, en als er opnieuw aanpassingen nodig zijn, hoor ik dat vanzelf
+
+https://laser-ontharen-9f0cb1ed5b3b8f868e9e8d51.webflow.io/
+
 
 
 
