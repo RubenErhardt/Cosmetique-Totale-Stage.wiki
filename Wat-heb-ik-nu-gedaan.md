@@ -3,14 +3,14 @@
 - van lennep verder met site hulp alles
 - webflow https://www.nederland.cosmetique-totale.com/ redesign + user test etc met wendy 
 - collorsience collecties aangemaakt
--sitemap gemaakt van lennep https://vanlennepkliniek.webflow.io/sitemap
+- sitemap gemaakt van lennep https://vanlennepkliniek.webflow.io/sitemap
 - make automatisering
 - figma ontwerpen
 - sticky button en onscroll naarbeneden <991px van lennep NL/ENG translated
 - figma maken bedank pagina recruitment (nog maken)
 - zo bedank pagina formulier
-- artikel delen / reactie delen. artikel
-- hulp david duitsland
+- artikel delen / reactie delen. artikel wees duidelijk man screenshuots staan in computer, gaat over business en accessibility 
+- hulp david duitsland hij stelde vragen aaan mij veel verantwoordelijkheid 
 - asana taken checken
 - screenshots erbij verzamelen
 - calls teams
@@ -22,3 +22,4 @@
 - make optimisation
 - bug modulator DE
 - recaptcha bug fixes
+- mediderm pagina gemaakt 
