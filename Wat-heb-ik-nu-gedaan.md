@@ -23,3 +23,4 @@
 - bug modulator DE
 - recaptcha bug fixes
 - mediderm pagina gemaakt 
+- van lennep lighthouse shiezle
