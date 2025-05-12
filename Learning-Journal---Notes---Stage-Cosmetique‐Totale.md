@@ -1314,6 +1314,20 @@ Mediderm is afgerond en Nino kan nu beginnen met testen. De inschatting was dat 
 
 https://laser-ontharen-9f0cb1ed5b3b8f868e9e8d51.webflow.io/
 
+## 12-05
+Vandaag geëxperimenteerd met de nieuwe, gratis GSAP-integratie in Webflow. Super gebruiksvriendelijk en chill om mee te werken – het maakt animaties echt toegankelijk en zorgt dat je website op een eenvoudige manier tot leven komt.
+
+https://gsap-x-webflow-377f9f.webflow.io/
+
+![Screenshot 2025-05-12 105936](https://github.com/user-attachments/assets/a1d7cb55-1123-4177-9073-04831abdf274)
+
+
+In de ochtend had ik een meeting met Van Lennep waarin we een aantal inhoudelijke punten hebben besproken en direct enkele aanpassingen doorgevoerd. Daarnaast ook een bug opgelost bij de recruitmentpagina, waar het inschrijfformulier niet goed werkte – dit is nu gefixt. Ook heb ik nog wat lighthouse testjes gemaakt op de vanlennep site en wat kleine dingetjes gefixt
+
+![Screenshot 2025-05-12 110522](https://github.com/user-attachments/assets/94d8cb87-e209-404d-a846-d2adcbe39d6b)
+
+
+
 
 
 
