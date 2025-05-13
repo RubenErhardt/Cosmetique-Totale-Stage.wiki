@@ -1335,6 +1335,7 @@ Vandaag ben ik voor het eerst met Shopify Liquid aan de slag gegaan. Op zich is 
 
 https://shopify.dev/docs/api/liquid/objects/image
 
+https://cdn.shopify.com/s/files/1/0533/2089/files/Shopify_Partners_Learning_Liquid_2020.pdf
 
 
 
