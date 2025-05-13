@@ -1326,6 +1326,16 @@ In de ochtend had ik een meeting met Van Lennep waarin we een aantal inhoudelijk
 
 ![Screenshot 2025-05-12 110522](https://github.com/user-attachments/assets/94d8cb87-e209-404d-a846-d2adcbe39d6b)
 
+## 13-05
+Vandaag ben ik voor het eerst met Shopify Liquid aan de slag gegaan. Op zich is het goed te doen, maar ik merk wel dat ik nog echt even moet leren hoe alles precies werkt. Sommige dingen zijn nog best lastig of verwarrend — vooral het opbouwen van sections en hoe je alles koppelt. Maar ik denk dat het de komende dagen wel gaat landen. Als ik ermee blijf oefenen, ga ik het zeker begrijpen.
+
+![image](https://github.com/user-attachments/assets/df232aef-ccb1-42ed-b71f-df8c8aafed93)
+
+![image](https://github.com/user-attachments/assets/6013148b-9c87-4e69-ade9-ab1b0147b2f4)
+
+https://shopify.dev/docs/api/liquid/objects/image
+
+
 
 
 
