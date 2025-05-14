@@ -27,3 +27,4 @@
 - webflow gsap 
 - aanbiedingen summer deals vanlennep
 - https://webflow.com/blog/gsap-becomes-free
+- shopify liquid
