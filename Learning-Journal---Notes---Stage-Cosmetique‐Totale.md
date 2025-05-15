@@ -1337,6 +1337,21 @@ https://shopify.dev/docs/api/liquid/objects/image
 
 https://cdn.shopify.com/s/files/1/0533/2089/files/Shopify_Partners_Learning_Liquid_2020.pdf
 
+## 14/05 
+Ik ben weer verder gegaan met Shopify Liquid. Toch wat lastiger dan het in eerste instantie leek – er zitten best veel dingen in die nét even anders werken dan je zou verwachten.
+
+Om wat gerichter te kunnen testen heb ik Nino gevraagd om een clean canvas aan te maken. Dat maakt het een stuk makkelijker om zonder ruis dingen uit te proberen en te begrijpen hoe alles precies in elkaar steekt.
+
+## 15/05
+Het clean canvas heeft me zeker geholpen – veel fijner om in een lege omgeving te kunnen testen zonder afleiding. Daarmee heb ik een mooie start kunnen maken met het werken in Shopify Liquid.
+
+Daarnaast heb ik wat geëxperimenteerd met GSAP-animaties om te kijken hoe dat zich laat combineren met Liquid. Werkt verrassend goed!
+
+Verder heb ik Daphne van recruitment nog even geholpen met een aantal dingen.
+Er is natuurlijk nog genoeg te leren, maar de basis is gelegd en dat geeft vertrouwen voor de volgende stappen.
+
+
+
 
 
 
