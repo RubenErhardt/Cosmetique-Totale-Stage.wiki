@@ -1347,7 +1347,7 @@ Het clean canvas heeft me zeker geholpen – veel fijner om in een lege omgeving
 
 Daarnaast heb ik wat geëxperimenteerd met GSAP-animaties om te kijken hoe dat zich laat combineren met Liquid. Werkt verrassend goed!
 
-Verder heb ik Daphne van recruitment nog even geholpen met een aantal dingen.
+Verder heb ik Daphne van recruitment nog even geholpen met een aantal dingen. Met van lennep heb ik een gesprekje gehad over de nieuwe layout van een aantal dingen, en wat ze van de veranderingen vond. 
 Er is natuurlijk nog genoeg te leren, maar de basis is gelegd en dat geeft vertrouwen voor de volgende stappen. Ook is het eindelijk gelukt om sticky navbar te manupileren. 
 
 ![image](https://github.com/user-attachments/assets/9daa7820-68f7-4662-b56b-42f5d2ec582c)
