@@ -1340,8 +1340,9 @@ https://cdn.shopify.com/s/files/1/0533/2089/files/Shopify_Partners_Learning_Liqu
 ## 14/05 
 Ik ben weer verder gegaan met Shopify Liquid. Toch wat lastiger dan het in eerste instantie leek – er zitten best veel dingen in die nét even anders werken dan je zou verwachten.
 
-Om wat gerichter te kunnen testen heb ik Nino gevraagd om een clean canvas aan te maken. Dat maakt het een stuk makkelijker om zonder ruis dingen uit te proberen en te begrijpen hoe alles precies in elkaar steekt.
+Om wat gerichter te kunnen testen heb ik Nino gevraagd om een clean canvas aan te maken. Dat maakt het een stuk makkelijker om zonder ruis dingen uit te proberen en te begrijpen hoe alles precies in elkaar steekt. vergadering over embraco engaged 
 
+![Screenshot 2025-05-14 100240](https://github.com/user-attachments/assets/cf769016-5fea-4dfd-8bfc-30cd9cc47033)
 ## 15/05
 Het clean canvas heeft me zeker geholpen – veel fijner om in een lege omgeving te kunnen testen zonder afleiding. Daarmee heb ik een mooie start kunnen maken met het werken in Shopify Liquid.
 
