@@ -1355,6 +1355,20 @@ Er is natuurlijk nog genoeg te leren, maar de basis is gelegd en dat geeft vertr
 
 ![image](https://github.com/user-attachments/assets/e57e9a40-02a4-4b14-8aa7-5275d8c254ba)
 
+## Week 19 juni
+
+Deze week stond volledig in het teken van het verdiepen in Shopify Liquid. Ik heb me gericht op het begrijpen van de structuur en syntax, en een volledige website nagebouwd om het in de praktijk toe te passen. Dit was een leerzaam proces waarin ik veel inzicht heb gekregen in hoe Liquid werkt binnen het Shopify-ecosysteem.
+
+Daarnaast heb ik Daniela van Van Lennep geholpen met een aantal verbeterpunten voor de website. Samen hebben we gekeken naar hoe de site gebruiksvriendelijker en efficiënter kon worden ingericht.
+
+Een ander mooi resultaat deze week is dat de website van Mediderm nu live staat. Hier heb ik zelfstandig aan gewerkt en het project succesvol afgerond.
+
+Gisteren heb ik me verdiept in het doorverwijzen van dode links — een frustrerend maar belangrijk proces om de gebruikerservaring en SEO te optimaliseren.
+
+Vandaag ga ik de Shopify Liquid-website van Colorescience afronden en de laatste deadlinks fixen, zodat ook deze website helemaal netjes staat.
+
+
+
 
 
 
